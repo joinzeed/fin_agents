@@ -1,0 +1,172 @@
+{
+  "scout_name": "bankruptcy_plays_scout",
+  "description": "Monitor companies entering bankruptcy proceedings, track court hearing progress, analyze capital structures, and assess emergence probability with detailed legal team and advisor tracking",
+  "requirements": {
+    "objectives": [
+      "Track companies that have announced bankruptcy filings (Chapter 11, Chapter 7)",
+      "Monitor progress through court hearings and key bankruptcy milestones",
+      "Analyze visibility and timing on emerging from bankruptcy with equity reorganization",
+      "Assess likelihood of emerging from bankruptcy based on financial and operational factors",
+      "Provide detailed analysis of capital stack including debt, preferred equity, and holder details",
+      "Track lawyers, advisors, and other professionals involved in bankruptcy proceedings",
+      "Monitor creditor committee formation and composition changes"
+    ],
+    "topics": [
+      {
+        "keyword": "Chapter 11 bankruptcy filing",
+        "context": "Corporate bankruptcy protection filings and reorganization proceedings",
+        "priority": "high"
+      },
+      {
+        "keyword": "bankruptcy court hearing",
+        "context": "Court proceedings, hearings, and judicial decisions in bankruptcy cases",
+        "priority": "high"
+      },
+      {
+        "keyword": "debtor in possession",
+        "context": "DIP financing, management retention, and operational control during bankruptcy",
+        "priority": "high"
+      },
+      {
+        "keyword": "bankruptcy plan of reorganization",
+        "context": "Proposed restructuring plans and emergence scenarios",
+        "priority": "high"
+      },
+      {
+        "keyword": "creditor committee",
+        "context": "Unsecured creditors committee formation and activities",
+        "priority": "high"
+      },
+      {
+        "keyword": "bankruptcy emergence",
+        "context": "Companies emerging from bankruptcy protection with new capital structure",
+        "priority": "high"
+      },
+      {
+        "keyword": "equity reorganization",
+        "context": "Restructuring of equity ownership and new share issuance",
+        "priority": "high"
+      },
+      {
+        "keyword": "asset sale bankruptcy",
+        "context": "Section 363 sales and asset disposition in bankruptcy",
+        "priority": "medium"
+      },
+      {
+        "keyword": "bankruptcy financing",
+        "context": "DIP loans, exit financing, and capital raising during proceedings",
+        "priority": "medium"
+      },
+      {
+        "keyword": "cramdown provision",
+        "context": "Court-imposed reorganization plans over creditor objections",
+        "priority": "medium"
+      },
+      {
+        "keyword": "bankruptcy recovery analysis",
+        "context": "Recovery rates and valuations for different creditor classes",
+        "priority": "high"
+      },
+      {
+        "keyword": "restructuring advisor",
+        "context": "Investment banks, consultants, and advisors in bankruptcy cases",
+        "priority": "medium"
+      }
+    ],
+    "information_types": [
+      "Bankruptcy petition filings and initial court documents",
+      "Court hearing schedules and outcomes",
+      "Debtor financial statements and cash flow projections",
+      "Capital structure analysis and creditor classifications",
+      "Plan of reorganization proposals and amendments",
+      "Creditor committee appointments and communications",
+      "Professional fee applications and advisor appointments",
+      "Asset valuation reports and appraisals",
+      "Recovery analysis and distribution estimates",
+      "Emergence timeline updates and conditions",
+      "New equity issuance and ownership structure",
+      "Management changes and board appointments"
+    ],
+    "schedule": {
+      "frequency": "event_driven",
+      "specific_times": [],
+      "timezone": "EST",
+      "triggers": [
+        "New bankruptcy filing announcements",
+        "Court hearing scheduling and results",
+        "Plan of reorganization filings",
+        "Creditor committee formation",
+        "Emergence from bankruptcy announcements",
+        "Asset sale approvals and completions",
+        "Professional team appointments",
+        "Significant creditor objections or settlements"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "Large corporate bankruptcies with potential for equity recovery and reorganization",
+      "ranking_factors": [
+        "Size and complexity of bankruptcy case",
+        "Likelihood of successful reorganization vs liquidation",
+        "Presence of valuable assets or ongoing operations",
+        "Quality and experience of legal and advisory teams",
+        "Creditor cooperation and plan support levels",
+        "Timeline to emergence and key milestone proximity",
+        "Potential equity value in reorganized entity"
+      ],
+      "source_preferences": [
+        "Court filing documents and PACER database",
+        "Company press releases and SEC filings",
+        "Legal and restructuring industry publications (American Bankruptcy Institute, The Deal)",
+        "Financial news covering bankruptcy proceedings (WSJ, Bloomberg, Reuters)",
+        "Restructuring advisor and law firm announcements",
+        "Creditor committee communications and statements",
+        "Industry trade publications relevant to debtor companies",
+        "Court hearing transcripts and judicial opinions"
+      ]
+    },
+    "constraints": {
+      "time_limit": 60,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "real-time to 7 days",
+      "screening_criteria": {
+        "minimum_case_size": "$50M in assets or liabilities",
+        "case_types": ["Chapter 11 reorganization", "Chapter 7 liquidation with asset sales"],
+        "geographic_focus": "US bankruptcy courts",
+        "excluded_sectors": ["Individual consumer bankruptcies", "Small business Chapter 7 cases"]
+      }
+    },
+    "output_preferences": {
+      "format": "comprehensive_case_analysis",
+      "structure": "detailed_bankruptcy_profiles",
+      "length": "2000-3000 words per major case update",
+      "components": [
+        "Company overview and bankruptcy filing details",
+        "Court hearing schedule and recent developments",
+        "Detailed capital structure analysis with creditor classifications",
+        "Creditor committee composition and key participants",
+        "Recovery analysis and emergence probability assessment",
+        "Legal team and advisor details with track records",
+        "Timeline for reorganization with key milestone dates",
+        "Asset valuation and potential equity value analysis",
+        "Comparable case outcomes and precedent analysis"
+      ],
+      "style": "Detailed legal and financial analysis with focus on investment implications",
+      "focus_areas": [
+        "Debt structure and recovery waterfall analysis",
+        "Asset quality and valuation methodologies",
+        "Management team retention and operational continuity",
+        "Legal strategy and advisor effectiveness",
+        "Creditor dynamics and negotiation progress",
+        "Regulatory and operational challenges",
+        "Timeline risks and emergence probability factors",
+        "New equity structure and ownership distribution"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

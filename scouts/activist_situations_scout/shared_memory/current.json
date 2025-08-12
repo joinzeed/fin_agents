@@ -1,0 +1,246 @@
+{
+  "last_updated": "2025-08-12T15:45:00Z",
+  "active_situations": [
+    {
+      "target_company": "BP Plc",
+      "activist_investor": "Elliott Investment Management",
+      "position_size": "£3.8 billion (~5% stake)",
+      "stage": "active_engagement",
+      "campaign_launch": "2025-02",
+      "key_demands": [
+        "Pivot away from renewable energy investments",
+        "Target $20B annual free cash flow by 2027",
+        "Reduce capex from $13-15B to $12B annually",
+        "Enhanced cost reduction and asset optimization"
+      ],
+      "success_probability": "85% (Very High)",
+      "next_catalyst": "Q3 2025 strategic update",
+      "market_cap": "large_cap",
+      "sector": "energy"
+    },
+    {
+      "target_company": "Avantor Inc",
+      "activist_investor": "Engine Capital",
+      "position_size": "~3% stake (~$235M)",
+      "stage": "campaign_launch",
+      "campaign_launch": "2025-08-11",
+      "key_demands": [
+        "Strategic alternatives evaluation",
+        "Potential sale at $17-19/share",
+        "Board refresh and governance improvements",
+        "Asset divestitures and enhanced buybacks"
+      ],
+      "success_probability": "60% (Moderate)",
+      "next_catalyst": "Board response to strategic alternatives",
+      "market_cap": "large_cap",
+      "sector": "life_sciences"
+    }
+  ],
+  "recent_filings": [
+    {
+      "date": "2025-04-22",
+      "company": "BP Plc",
+      "activist": "Elliott Investment Management",
+      "stake": "5%",
+      "filing_type": "13D disclosure",
+      "intent": "Strategic engagement and operational improvements"
+    }
+  ],
+  "proxy_contests": [
+    {
+      "company": "Phillips 66",
+      "activist": "Elliott Investment Management",
+      "status": "ongoing",
+      "nominees": "4 director candidates",
+      "proxy_support": "ISS and Glass Lewis recommendations secured"
+    }
+  ],
+  "settlement_pipeline": [
+    {
+      "company": "Autodesk Inc",
+      "activist": "Starboard Value",
+      "settlement_date": "2025-04",
+      "terms": "2 board seats (Jeff Epstein, Christie Simons)",
+      "operational_targets": "45% operating margin by FY2028",
+      "status": "completed"
+    }
+  ],
+  "tracking_metrics": {
+    "total_active_situations": 2,
+    "situations_by_stage": {
+      "position_building": 0,
+      "campaign_launch": 1,
+      "active_engagement": 1,
+      "proxy_contest": 1,
+      "settlement_negotiation": 0,
+      "outcome_pending": 0
+    },
+    "situations_by_market_cap": {
+      "large_cap": 2,
+      "mid_cap": 0,
+      "small_cap": 0
+    },
+    "campaign_outcomes": {
+      "successful_settlements": 1,
+      "proxy_wins": 0,
+      "proxy_losses": 0,
+      "withdrawn_campaigns": 0,
+      "ongoing_campaigns": 2
+    }
+  },
+  "activist_investors": {
+    "active_firms": [
+      {
+        "name": "Elliott Investment Management",
+        "aum": "$117.3 billion",
+        "active_campaigns": 3,
+        "recent_activity": [
+          "BP Plc - £3.8B position, 5% stake",
+          "Phillips 66 - proxy contest with 4 nominees",
+          "HPE - $1.5B+ position disclosed"
+        ],
+        "track_record": "48-year history, proven energy sector success",
+        "success_rate_2025": "High (multiple early implementations)"
+      },
+      {
+        "name": "Starboard Value",
+        "active_campaigns": 0,
+        "recent_activity": [
+          "Autodesk settlement completed April 2025"
+        ],
+        "track_record": "Technology sector focus, operational improvement expertise"
+      },
+      {
+        "name": "Engine Capital",
+        "active_campaigns": 1,
+        "recent_activity": [
+          "Avantor Inc - 3% position, strategic alternatives campaign"
+        ],
+        "track_record": "Life sciences sector specialization"
+      }
+    ],
+    "recent_position_changes": [
+      {
+        "date": "2025-08-11",
+        "activist": "Engine Capital",
+        "company": "Avantor Inc",
+        "action": "Campaign launch with 3% position"
+      },
+      {
+        "date": "2025-04",
+        "activist": "Elliott Investment Management",
+        "company": "HPE",
+        "action": "Built $1.5B+ position"
+      }
+    ],
+    "campaign_announcements": [
+      {
+        "date": "2025-08-11",
+        "activist": "Engine Capital",
+        "company": "Avantor Inc",
+        "demands": "Strategic alternatives, potential sale $17-19/share"
+      }
+    ],
+    "track_record_updates": [
+      {
+        "activist": "Starboard Value",
+        "outcome": "Successful Autodesk settlement",
+        "achievement": "2 board seats, 45% margin target",
+        "timeline": "December 2024 - April 2025"
+      }
+    ]
+  },
+  "target_companies": {
+    "under_pressure": [
+      {
+        "company": "BP Plc",
+        "pressure_type": "Strategic pivot demands",
+        "activist": "Elliott Investment Management",
+        "response": "Implementing $2B renewable cuts, offshore wind spinout"
+      },
+      {
+        "company": "Avantor Inc",
+        "pressure_type": "Strategic alternatives",
+        "activist": "Engine Capital",
+        "response": "Board actively engaged in strategic evaluation"
+      }
+    ],
+    "defensive_measures": [],
+    "management_changes": [
+      {
+        "company": "Autodesk Inc",
+        "change": "Workforce reduction of 1,350 jobs (9%)",
+        "context": "Starboard Value campaign response"
+      }
+    ],
+    "strategic_reviews": [
+      {
+        "company": "BP Plc",
+        "type": "Comprehensive strategy reset",
+        "timeline": "Q3 2025 update expected",
+        "scope": "Energy transition strategy revision"
+      }
+    ]
+  },
+  "market_conditions": {
+    "activist_activity_trends": {
+      "q1_2025_campaigns": 70,
+      "yoy_growth": "17% increase globally",
+      "us_market_growth": "46% spike",
+      "board_seats_secured_h1": 112,
+      "settlement_rate": "92% (5-year high)"
+    },
+    "shareholder_support_environment": {
+      "big_three_voting": "Generally supporting incumbents",
+      "proxy_advisory_influence": "ISS/Glass Lewis recommendations critical",
+      "institutional_threshold": "Support required for campaign success"
+    },
+    "regulatory_environment": "Favorable for operational improvements, ESG pressure on energy campaigns",
+    "sector_specific_activity": [
+      {
+        "sector": "Energy",
+        "trend": "Renewed focus on traditional hydrocarbons",
+        "key_campaigns": "Elliott/BP, previous Suncor success"
+      },
+      {
+        "sector": "Technology",
+        "trend": "Margin expansion focus, settlement preference",
+        "key_campaigns": "Starboard/Autodesk template"
+      },
+      {
+        "sector": "Life Sciences",
+        "trend": "Industry consolidation, M&A pressure",
+        "key_campaigns": "Engine/Avantor strategic alternatives"
+      }
+    ]
+  },
+  "upcoming_catalysts": {
+    "shareholder_meetings": [
+      {
+        "company": "BP Plc",
+        "date": "2025 AGM (Q2)",
+        "significance": "Elliott's strategic pivot vote"
+      }
+    ],
+    "proxy_deadlines": [
+      {
+        "company": "Phillips 66",
+        "activist": "Elliott Investment Management",
+        "status": "4 nominees pending vote"
+      }
+    ],
+    "settlement_negotiations": [],
+    "strategic_review_timelines": [
+      {
+        "company": "BP Plc",
+        "milestone": "Q3 2025 comprehensive strategy update",
+        "importance": "Elliott campaign implementation assessment"
+      },
+      {
+        "company": "Avantor Inc",
+        "milestone": "Board strategic alternatives evaluation",
+        "timeline": "12-18 months estimated"
+      }
+    ]
+  }
+}

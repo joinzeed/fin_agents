@@ -1,0 +1,114 @@
+{
+  "last_updated": "2025-08-12T14:45:00Z",
+  "qualifying_companies": [
+    {
+      "symbol": "ATYR",
+      "name": "aTyr Pharma, Inc.",
+      "market_cap": "$466-519M",
+      "catalyst": "Phase 3 sarcoidosis data Q3 2025",
+      "priority": "high",
+      "approval_probability": "70-75%",
+      "analyst_target": "$19.86",
+      "upside_potential": "274%"
+    },
+    {
+      "symbol": "INSM", 
+      "name": "Insmed Incorporated",
+      "market_cap": "~$400M",
+      "catalyst": "Brensocatib PDUFA Aug 12, 2025",
+      "priority": "high",
+      "approval_probability": "60-65%"
+    },
+    {
+      "symbol": "CADL",
+      "name": "Candel Therapeutics",
+      "market_cap": "~$150-200M", 
+      "catalyst": "CAN-2409 NSCLC final data Q1 2025",
+      "priority": "medium-high",
+      "approval_probability": "65-70%"
+    },
+    {
+      "symbol": "FBIO",
+      "name": "Fortress Biotech (CUTX-101)",
+      "market_cap": "~$300M",
+      "catalyst": "CUTX-101 PDUFA Sep 30, 2025", 
+      "priority": "high",
+      "approval_probability": "75-80%"
+    },
+    {
+      "symbol": "VKTX",
+      "name": "Viking Therapeutics",
+      "market_cap": "~$400M",
+      "catalyst": "VK2809 NASH development 2025",
+      "priority": "medium",
+      "approval_probability": "55-60%"
+    },
+    {
+      "symbol": "TLSA", 
+      "name": "Tiziana Life Sciences",
+      "market_cap": "~$200M",
+      "catalyst": "Phase 2 MS trial progression 2025",
+      "priority": "medium",
+      "approval_probability": "50-55%"
+    },
+    {
+      "symbol": "MDCX",
+      "name": "Medicus Pharma", 
+      "market_cap": "~$180M",
+      "catalyst": "Phase 2 interim analysis Q1 2025",
+      "priority": "medium",
+      "approval_probability": "50-55%"
+    }
+  ],
+  "catalyst_timeline": [
+    {
+      "date": "2025-08-12",
+      "company": "INSM",
+      "event": "Brensocatib PDUFA date",
+      "impact": "high"
+    },
+    {
+      "date": "2025-09-15",
+      "company": "ATYR", 
+      "event": "Phase 3 sarcoidosis topline data",
+      "impact": "very_high"
+    },
+    {
+      "date": "2025-09-30",
+      "company": "FBIO",
+      "event": "CUTX-101 PDUFA date",
+      "impact": "high"
+    },
+    {
+      "date": "2025-Q1",
+      "company": "CADL",
+      "event": "CAN-2409 NSCLC final data",
+      "impact": "medium-high"
+    }
+  ],
+  "market_conditions": {
+    "biotech_sentiment": "improving",
+    "small_cap_volatility": "elevated",
+    "catalyst_season": "active",
+    "fda_environment": "supportive_for_orphan_drugs"
+  },
+  "screening_results": {
+    "last_scan_date": "2025-08-12T14:45:00Z",
+    "total_companies_screened": 50,
+    "companies_meeting_criteria": 7,
+    "pass_rate": "14%"
+  },
+  "tracked_metrics": {
+    "average_implied_volatility": "high",
+    "sector_performance": "mixed_with_catalyst_driven_moves",
+    "upcoming_catalysts_count": 4,
+    "high_priority_catalysts": 3
+  },
+  "key_insights": [
+    "aTyr Pharma represents highest conviction opportunity with Phase 3 sarcoidosis data in Sept 2025",
+    "Multiple companies at market cap threshold requiring monitoring",
+    "Strong regulatory support for orphan indications creating favorable approval environment", 
+    "Limited analyst coverage on smaller names presents valuation opportunity",
+    "Q3 2025 emerging as critical catalyst period for multiple companies"
+  ]
+}

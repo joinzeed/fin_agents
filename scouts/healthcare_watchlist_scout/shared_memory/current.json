@@ -1,0 +1,146 @@
+{
+  "last_updated": "2025-08-12T15:45:00Z",
+  "high_volume_stocks": [
+    {
+      "symbol": "HCTI",
+      "company": "Healthcare Triangle Inc",
+      "volume": "3_billion_plus",
+      "volume_percentage_of_market": "15%",
+      "price_movement": "doubled_to_5_cents",
+      "significance": "most_actively_traded_us_stock"
+    },
+    {
+      "symbol": "TNXP", 
+      "company": "Tonix Pharmaceuticals",
+      "ytd_performance": "570%",
+      "float": "7_million_shares",
+      "significance": "russell_index_addition_institutional_buying"
+    }
+  ],
+  "high_movement_stocks": [
+    {
+      "symbol": "GUARDANT",
+      "company": "Guardant Health",
+      "recent_performance": "+30.93%",
+      "twelve_month_performance": "+48.38%"
+    },
+    {
+      "symbol": "VRTX",
+      "company": "Vertex Pharmaceuticals", 
+      "recent_performance": "-20.73%",
+      "status": "potential_reversal_opportunity"
+    },
+    {
+      "symbol": "SNGX",
+      "company": "Soligenix",
+      "recent_spike": "330%",
+      "catalyst": "phase_2_trial_success"
+    }
+  ],
+  "top_healthcare_news": [
+    {
+      "date": "2025-08-08",
+      "headline": "Boehringer Ingelheim Receives FDA Approval for Hernexeos",
+      "significance": "first_oral_her2_targeted_nsclc_therapy",
+      "market_impact": "1_billion_peak_sales_potential"
+    },
+    {
+      "date": "2025-08-06", 
+      "headline": "Modeyso FDA Approval for Rare Brain Cancer",
+      "significance": "accelerated_approval_h3_k27m_mutant_glioma"
+    },
+    {
+      "date": "2025-07-31",
+      "headline": "Soligenix Completes Phase 2a SGX945 Study",
+      "significance": "biological_efficacy_behcets_disease_no_adverse_events"
+    }
+  ],
+  "portfolio_companies": [],
+  "uk_microcaps": [
+    {
+      "symbol": "OXB",
+      "company": "Oxford Biomedica", 
+      "focus": "gene_cell_therapy_cdmo",
+      "technology": "lentivector_platform",
+      "transformation": "pure_play_cdmo_model"
+    },
+    {
+      "symbol": "RENI",
+      "company": "Renalytix",
+      "focus": "ai_enabled_kidney_disease_diagnostics",
+      "recent_funding": "11_8_million_pounds",
+      "revenue_target": "3_2_million_usd_2025"
+    },
+    {
+      "company": "Oxford Nanopore",
+      "technology": "nanopore_sequencing",
+      "market_opportunity": "genomics_personalized_medicine"
+    }
+  ],
+  "us_microcaps": [
+    {
+      "symbol": "TNXP",
+      "company": "Tonix Pharmaceuticals",
+      "market_cap": "microcap",
+      "float": "7_million_shares", 
+      "immediate_catalyst": "fda_decision_august_15_2025",
+      "opportunity": "first_fibromyalgia_drug_15_years",
+      "additional_catalyst": "34_million_dod_contract"
+    },
+    {
+      "symbol": "SNGX", 
+      "company": "Soligenix",
+      "market_cap": "microcap",
+      "float": "3_million_shares",
+      "catalyst": "phase_2a_success_behcets_disease",
+      "pipeline_value": "2_billion_rare_disease",
+      "competitive_advantage": "superior_safety_vs_apremilast"
+    },
+    {
+      "company": "Bright Minds Biosciences",
+      "focus": "pain_neuropsychiatric_treatments",
+      "recent_high": "55_77_usd"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "date": "2025-08-15",
+      "event": "Tonix FDA Decision TNX-102 SL Fibromyalgia",
+      "significance": "binary_event_first_new_drug_15_years",
+      "market_opportunity": "6_12_million_us_patients"
+    },
+    {
+      "timeframe": "late_2025",
+      "event": "Bayer Sevabertinib Priority Review Decision", 
+      "significance": "competing_her2_nsclc_therapy"
+    },
+    {
+      "timeframe": "2026",
+      "event": "Boehringer Phase III LUNG-2 Results",
+      "significance": "first_line_expansion_hernexeos"
+    }
+  ],
+  "screening_results": {
+    "last_scan_date": "2025-08-12T15:45:00Z",
+    "total_healthcare_stocks_screened": 15,
+    "stocks_meeting_volume_criteria": 2,
+    "stocks_meeting_movement_criteria": 4, 
+    "microcaps_identified": 8
+  },
+  "market_conditions": {
+    "healthcare_sector_performance": "mixed_large_cap_weakness_small_cap_strength",
+    "volume_leaders": ["HCTI", "TNXP"],
+    "price_movers": ["GUARDANT", "SNGX", "TNXP"],
+    "sector_themes": [
+      "fda_approval_acceleration_precision_oncology",
+      "government_contracts_biodefense",
+      "russell_index_additions_institutional_flows"
+    ]
+  },
+  "tracked_metrics": {
+    "average_healthcare_volume": "elevated_institutional_repositioning",
+    "sector_rotation_indicator": "favoring_catalyst_driven_small_caps",
+    "news_sentiment_score": "positive_fda_approval_momentum", 
+    "catalyst_density": 8
+  }
+}

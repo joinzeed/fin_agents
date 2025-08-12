@@ -1,0 +1,210 @@
+{
+  "scout_name": "activist_situations_scout",
+  "description": "Monitor activist investor positions and campaigns, tracking acquisition of sizeable stakes, campaign progress, board representation efforts, and potential outcomes analysis",
+  "requirements": {
+    "objectives": [
+      "Track companies where activist investors are acquiring sizeable positions",
+      "Monitor new activist campaigns and their strategic objectives",
+      "Analyze progress of ongoing activist situations and developments",
+      "Assess potential outcomes and success probability of activist campaigns",
+      "Track board representation efforts and proxy contest developments",
+      "Monitor activist investor profiles and track records for context",
+      "Provide comprehensive situation analysis with investment implications"
+    ],
+    "topics": [
+      {
+        "keyword": "activist investor position",
+        "context": "Activist investors acquiring sizeable stakes in public companies",
+        "priority": "high"
+      },
+      {
+        "keyword": "activist campaign launch",
+        "context": "Announcement of activist campaigns and strategic demands",
+        "priority": "high"
+      },
+      {
+        "keyword": "proxy contest",
+        "context": "Proxy fights and board representation battles",
+        "priority": "high"
+      },
+      {
+        "keyword": "board representation demand",
+        "context": "Requests for board seats and governance changes",
+        "priority": "high"
+      },
+      {
+        "keyword": "activist settlement agreement",
+        "context": "Negotiated settlements between activists and target companies",
+        "priority": "high"
+      },
+      {
+        "keyword": "spin-off demand",
+        "context": "Activist demands for asset divestitures and spin-offs",
+        "priority": "high"
+      },
+      {
+        "keyword": "strategic alternative pressure",
+        "context": "Activist pressure for sale processes and strategic reviews",
+        "priority": "high"
+      },
+      {
+        "keyword": "capital allocation critique",
+        "context": "Activist criticism of capital allocation and shareholder returns",
+        "priority": "medium"
+      },
+      {
+        "keyword": "management change demand",
+        "context": "Activist calls for CEO or senior management changes",
+        "priority": "high"
+      },
+      {
+        "keyword": "operational improvement demand",
+        "context": "Activist demands for operational efficiency and cost reduction",
+        "priority": "medium"
+      },
+      {
+        "keyword": "13D filing",
+        "context": "Schedule 13D filings indicating activist intent and position details",
+        "priority": "high"
+      },
+      {
+        "keyword": "poison pill adoption",
+        "context": "Target company defensive measures against activist campaigns",
+        "priority": "medium"
+      },
+      {
+        "keyword": "activist presentation",
+        "context": "Public presentations and investor decks from activist investors",
+        "priority": "high"
+      },
+      {
+        "keyword": "proxy advisory recommendation",
+        "context": "ISS and Glass Lewis recommendations on activist proposals",
+        "priority": "medium"
+      },
+      {
+        "keyword": "shareholder meeting outcome",
+        "context": "Results of annual meetings and proxy contests involving activists",
+        "priority": "high"
+      }
+    ],
+    "information_types": [
+      "Schedule 13D filings and beneficial ownership reports",
+      "Activist investor presentations and public letters",
+      "Target company responses and defense strategies",
+      "Proxy contest filings and solicitation materials",
+      "Board composition changes and director appointments",
+      "Settlement agreements and negotiated outcomes",
+      "Shareholder meeting voting results",
+      "Strategic review announcements and outcomes",
+      "Asset divestiture and spin-off announcements",
+      "Management team changes and executive appointments",
+      "Proxy advisory firm recommendations",
+      "Institutional investor position changes",
+      "Media coverage and analyst commentary",
+      "Financial performance metrics and operational improvements"
+    ],
+    "schedule": {
+      "frequency": "event_driven",
+      "specific_times": [],
+      "timezone": "EST",
+      "triggers": [
+        "New Schedule 13D filings above 5% threshold",
+        "Activist campaign announcements and public letters",
+        "Proxy contest initiation and filing updates",
+        "Board settlement announcements",
+        "Shareholder meeting voting results",
+        "Strategic alternative process announcements",
+        "Management or board composition changes",
+        "Asset divestiture or spin-off announcements",
+        "Poison pill adoptions or defensive measure implementations",
+        "Proxy advisory firm recommendation releases",
+        "Significant position size increases by known activists",
+        "Activist presentation releases and investor day announcements"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "Large-cap and mid-cap public companies with significant activist investor involvement and potential for meaningful value creation",
+      "ranking_factors": [
+        "Size and reputation of activist investor involved",
+        "Market capitalization and liquidity of target company",
+        "Potential magnitude of value creation opportunity",
+        "Likelihood of successful campaign outcome",
+        "Stage of activist campaign (initiation vs ongoing vs resolution)",
+        "Quality and track record of activist's strategic proposals",
+        "Management and board receptiveness to activist demands",
+        "Institutional shareholder support levels",
+        "Complexity and timeline of proposed changes",
+        "Media attention and market interest in situation"
+      ],
+      "source_preferences": [
+        "SEC EDGAR database for 13D/13G filings and proxy materials",
+        "Company press releases and investor relations communications",
+        "Activist investor websites and presentation materials",
+        "Financial news coverage (WSJ, Bloomberg, Reuters, CNBC)",
+        "Proxy advisory firm reports (ISS, Glass Lewis)",
+        "Specialized activist investing publications (13D Monitor, SharkRepellent)",
+        "Industry trade publications and sector-specific news",
+        "Investment research reports and analyst commentary",
+        "Conference call transcripts and investor presentations",
+        "Legal filings and court documents for contested situations"
+      ]
+    },
+    "constraints": {
+      "time_limit": 60,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "real-time to 14 days",
+      "screening_criteria": {
+        "minimum_market_cap": "$1B for large-cap focus, $250M for mid-cap situations",
+        "position_threshold": "Activist positions of 5% or greater ownership",
+        "geographic_focus": "US-listed public companies",
+        "excluded_categories": [
+          "Passive index fund ownership increases",
+          "Routine rebalancing activities",
+          "Micro-cap companies under $250M market cap",
+          "Private company situations"
+        ]
+      }
+    },
+    "output_preferences": {
+      "format": "comprehensive_situation_analysis",
+      "structure": "detailed_activist_profiles",
+      "length": "2000-4000 words per major situation update",
+      "components": [
+        "Activist investor profile and historical track record",
+        "Target company overview and fundamental analysis",
+        "Position size details and accumulation timeline",
+        "Campaign objectives and strategic demands breakdown",
+        "Board representation efforts and proxy contest status",
+        "Management and board response strategy analysis",
+        "Institutional shareholder positioning and likely voting behavior",
+        "Potential outcomes analysis with probability assessments",
+        "Timeline of key events and upcoming catalysts",
+        "Comparable situation analysis and precedent outcomes",
+        "Investment thesis evaluation and risk assessment",
+        "Market reaction analysis and valuation implications"
+      ],
+      "style": "Detailed investment analysis with focus on strategic implications and outcome probabilities",
+      "focus_areas": [
+        "Activist investor credibility and execution capability",
+        "Strategic merit and feasibility of proposed changes",
+        "Target company defensive positioning and options",
+        "Shareholder base composition and voting dynamics",
+        "Regulatory and legal considerations affecting outcomes",
+        "Operational and financial improvement potential",
+        "Timeline risks and catalyst dependency",
+        "Market conditions impact on campaign success",
+        "Precedent analysis and comparable situation outcomes",
+        "Valuation impact of successful vs unsuccessful campaigns",
+        "Risk-reward assessment for different stakeholder groups",
+        "Secondary effects on sector peers and industry dynamics"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

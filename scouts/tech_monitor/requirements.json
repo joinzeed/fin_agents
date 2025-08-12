@@ -1,0 +1,136 @@
+{
+  "scout_name": "tech_monitor",
+  "description": "Monitor major tech companies (FAANG) and frontier AI labs for news, product launches, and earnings reports",
+  "requirements": {
+    "objectives": [
+      "Track breaking news and announcements from FAANG companies and frontier AI labs",
+      "Identify and report on new product launches and major feature releases",
+      "Monitor and summarize quarterly earnings reports and financial updates",
+      "Highlight the most significant and exciting developments in the tech industry"
+    ],
+    "topics": [
+      {
+        "keyword": "Meta",
+        "context": "Facebook parent company - news, products, earnings",
+        "priority": "high"
+      },
+      {
+        "keyword": "Amazon",
+        "context": "E-commerce and cloud giant - AWS, retail, new services",
+        "priority": "high"
+      },
+      {
+        "keyword": "Apple",
+        "context": "Technology company - devices, services, earnings",
+        "priority": "high"
+      },
+      {
+        "keyword": "Netflix",
+        "context": "Streaming service - content, subscriber numbers, technology",
+        "priority": "high"
+      },
+      {
+        "keyword": "Google",
+        "context": "Alphabet subsidiary - search, AI, cloud, products",
+        "priority": "high"
+      },
+      {
+        "keyword": "Alphabet",
+        "context": "Google parent company - earnings, ventures, announcements",
+        "priority": "high"
+      },
+      {
+        "keyword": "OpenAI",
+        "context": "AI research lab - GPT models, ChatGPT, new research",
+        "priority": "high"
+      },
+      {
+        "keyword": "Anthropic",
+        "context": "AI safety company - Claude, research, funding",
+        "priority": "high"
+      },
+      {
+        "keyword": "Cohere",
+        "context": "Enterprise AI company - language models, partnerships",
+        "priority": "high"
+      },
+      {
+        "keyword": "Inflection AI",
+        "context": "Personal AI company - Pi assistant, funding, team updates",
+        "priority": "high"
+      },
+      {
+        "keyword": "Character.AI",
+        "context": "Conversational AI platform - features, user growth, funding",
+        "priority": "high"
+      },
+      {
+        "keyword": "Adept AI",
+        "context": "AI agents company - ACT models, enterprise solutions",
+        "priority": "high"
+      }
+    ],
+    "information_types": [
+      "Breaking news and announcements",
+      "Product launches and feature releases",
+      "Quarterly earnings reports",
+      "Strategic partnerships and acquisitions",
+      "Leadership changes and organizational updates",
+      "Research breakthroughs and technical achievements",
+      "Funding rounds and valuations",
+      "Regulatory and policy developments"
+    ],
+    "schedule": {
+      "frequency": "daily",
+      "specific_times": ["12:00"],
+      "timezone": "local",
+      "triggers": []
+    },
+    "priorities": {
+      "focus_criteria": "Most exciting and significant developments",
+      "ranking_factors": [
+        "Market impact and disruption potential",
+        "Innovation and technological breakthrough",
+        "Financial significance (revenue, valuation, market cap changes)",
+        "Strategic importance for industry direction",
+        "User/customer impact scale"
+      ],
+      "source_preferences": [
+        "Official company announcements and press releases",
+        "Major tech news outlets (TechCrunch, The Verge, Ars Technica)",
+        "Financial news sources (Bloomberg, Reuters, CNBC)",
+        "Company investor relations pages",
+        "Verified social media accounts of companies and executives"
+      ]
+    },
+    "constraints": {
+      "time_limit": 30,
+      "source_restrictions": [],
+      "depth": "moderate",
+      "recency_window": "24 hours"
+    },
+    "output_preferences": {
+      "format": "markdown",
+      "structure": "summary_with_links",
+      "length": "2000-3000 words total",
+      "components": [
+        "Executive summary of top 3-5 developments",
+        "Sectioned headlines with brief descriptions (2-3 sentences each)",
+        "Links to detailed reports for each item",
+        "Significance analysis for major developments"
+      ],
+      "style": "Professional but engaging, highlighting excitement and innovation",
+      "focus_areas": [
+        "Technological innovation and breakthroughs",
+        "Market-moving announcements",
+        "Competitive dynamics and strategic shifts",
+        "Financial performance highlights"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-01-30T12:00:00Z",
+    "last_modified": "2025-01-30T12:00:00Z",
+    "version": "1.0"
+  }
+}

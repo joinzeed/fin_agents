@@ -1,0 +1,154 @@
+{
+  "scout_name": "legal_situations_scout",
+  "description": "Monitor companies involved in legal situations including lawsuits, regulatory actions, and significant case developments, providing comprehensive analysis of legal risks and potential outcomes",
+  "requirements": {
+    "objectives": [
+      "Track companies involved in lawsuits both as plaintiff and defendant",
+      "Provide comprehensive overview of companies in active legal situations",
+      "Monitor and report on case progress and significant developments",
+      "Analyze legal situations and assess potential outcomes and impacts",
+      "Evaluate financial implications and settlement probabilities",
+      "Identify patterns and trends in corporate litigation"
+    ],
+    "topics": [
+      {
+        "keyword": "lawsuit filed",
+        "context": "New civil litigation involving corporations",
+        "priority": "high"
+      },
+      {
+        "keyword": "securities fraud",
+        "context": "SEC enforcement actions and private securities litigation",
+        "priority": "high"
+      },
+      {
+        "keyword": "class action lawsuit",
+        "context": "Class action suits against corporations",
+        "priority": "high"
+      },
+      {
+        "keyword": "antitrust lawsuit",
+        "context": "Antitrust and competition-related legal actions",
+        "priority": "high"
+      },
+      {
+        "keyword": "patent lawsuit",
+        "context": "Intellectual property litigation",
+        "priority": "medium"
+      },
+      {
+        "keyword": "employment lawsuit",
+        "context": "Workplace-related litigation and discrimination cases",
+        "priority": "medium"
+      },
+      {
+        "keyword": "regulatory action",
+        "context": "Government enforcement actions by SEC, DOJ, FTC, etc.",
+        "priority": "high"
+      },
+      {
+        "keyword": "settlement agreement",
+        "context": "Legal settlement announcements and terms",
+        "priority": "high"
+      },
+      {
+        "keyword": "court ruling",
+        "context": "Significant court decisions and verdicts",
+        "priority": "high"
+      },
+      {
+        "keyword": "summary judgment",
+        "context": "Motion for summary judgment decisions",
+        "priority": "medium"
+      },
+      {
+        "keyword": "class certification",
+        "context": "Class action certification decisions",
+        "priority": "high"
+      },
+      {
+        "keyword": "appeal filed",
+        "context": "Appeals of significant court decisions",
+        "priority": "medium"
+      }
+    ],
+    "information_types": [
+      "New lawsuit filings and complaints",
+      "Case progress and procedural developments",
+      "Settlement announcements and terms",
+      "Court rulings and verdicts",
+      "Regulatory enforcement actions",
+      "Appeal filings and decisions",
+      "Class action certifications",
+      "Motion outcomes (summary judgment, dismissal)",
+      "Discovery disputes and sanctions",
+      "Financial impact assessments"
+    ],
+    "schedule": {
+      "frequency": "event-driven",
+      "specific_times": [],
+      "timezone": "local",
+      "triggers": [
+        "New high-profile lawsuit filings",
+        "Major settlement announcements",
+        "Significant court rulings or verdicts",
+        "Class action certifications",
+        "Regulatory enforcement actions"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "High-impact legal developments affecting publicly traded companies",
+      "ranking_factors": [
+        "Financial exposure and potential damages",
+        "Market capitalization of involved companies",
+        "Precedent-setting legal issues",
+        "Industry-wide implications",
+        "Media coverage and public attention",
+        "Regulatory significance"
+      ],
+      "source_preferences": [
+        "Court filing databases (PACER, state court systems)",
+        "SEC enforcement releases",
+        "Corporate press releases and 8-K filings",
+        "Legal news outlets (Law360, Legal Intelligencer)",
+        "Financial news sources (Bloomberg Law, Reuters)",
+        "Industry trade publications"
+      ]
+    },
+    "constraints": {
+      "time_limit": 45,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "real-time to 7 days",
+      "company_scope": "Publicly traded companies with market cap > $1B"
+    },
+    "output_preferences": {
+      "format": "structured_report",
+      "structure": "case_analysis",
+      "length": "1500-2500 words per case",
+      "components": [
+        "Case overview and parties involved",
+        "Nature of lawsuit and specific claims",
+        "Court jurisdiction and assigned judge",
+        "Timeline and key milestones",
+        "Potential outcomes analysis",
+        "Financial impact assessment",
+        "Settlement probability evaluation",
+        "Strategic implications for involved parties"
+      ],
+      "style": "Professional legal analysis with clear risk assessment",
+      "focus_areas": [
+        "Financial impact and market implications",
+        "Legal precedent and strategic significance",
+        "Timeline and procedural developments",
+        "Settlement dynamics and probability",
+        "Regulatory compliance implications"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

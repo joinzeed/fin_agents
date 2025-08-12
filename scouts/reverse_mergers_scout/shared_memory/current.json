@@ -1,0 +1,133 @@
+{
+  "scout_name": "reverse_mergers_scout",
+  "last_updated": "2025-08-12T14:12:44Z",
+  "active_deals": {
+    "IGTA_AgileAlgo": {
+      "deal_id": "IGTA_AgileAlgo_2025",
+      "acquirer": "Inception Growth Acquisition Limited",
+      "acquirer_ticker": "IGTA",
+      "target": "AgileAlgo Holdings Limited",
+      "deal_type": "SPAC Business Combination",
+      "announcement_date": "2023-09-13",
+      "valuation": 160000000,
+      "currency": "USD",
+      "status": "Pending Shareholder Approval",
+      "key_dates": {
+        "shareholder_meeting": "2025-08-19T10:00:00+08:00",
+        "redemption_deadline": "2025-08-15T23:59:59-04:00",
+        "record_date": "2025-05-27"
+      },
+      "completion_probability": "Low",
+      "risk_factors": [
+        "Multiple meeting postponements",
+        "High historical redemption rate (71.5%)",
+        "Limited operating history of target",
+        "Aggressive earnout targets ($15M revenue requirement)",
+        "Extended timeline suggests execution challenges"
+      ],
+      "deal_terms": {
+        "exchange_ratio": "1:1",
+        "cash_consideration_per_share": 10.00,
+        "earnout_amount": 20000000,
+        "earnout_conditions": "Must achieve $15M consolidated revenue in 9 months starting Oct 2024"
+      },
+      "regulatory_filings": {
+        "proxy_statement": "2025-05-27",
+        "proxy_supplements": ["2025-06-26", "2025-07-31"],
+        "sec_clearance": "Obtained"
+      }
+    }
+  },
+  "completed_deals": {
+    "BlueAnt_BoatRocker": {
+      "deal_id": "BlueAnt_BoatRocker_2025",
+      "acquirer": "Blue Ant Media",
+      "target": "Boat Rocker Media",
+      "target_ticker": "BOAT.TO",
+      "deal_type": "Reverse Takeover",
+      "announcement_date": "2025-03-24",
+      "completion_date": "2025-08-09",
+      "valuation": 160000000,
+      "currency": "CAD",
+      "final_ticker": "BAMI.TO",
+      "exchange": "Toronto Stock Exchange",
+      "deal_terms": {
+        "exchange_ratio": "1.25 BOAT shares for 1 Blue Ant share",
+        "premium": "125%",
+        "cash_components": {
+          "minimum_cash": 25500000,
+          "initial_group_monetization": 17000000,
+          "vendor_takeback_note": 18000000,
+          "value_assurance_payment": 34700000
+        }
+      },
+      "ownership_structure": {
+        "blue_ant_shareholders": "73.5%",
+        "boat_rocker_shareholders": "26.5%",
+        "voting_control_macmillan": "77.5%"
+      }
+    }
+  },
+  "terminated_deals": {},
+  "tracking_summary": {
+    "total_deals_monitored": 2,
+    "active_count": 1,
+    "completed_count": 1,
+    "terminated_count": 0,
+    "last_new_deal": "2025-08-12T14:12:44Z",
+    "next_key_milestone": "2025-08-19T10:00:00+08:00"
+  },
+  "recent_alerts": [
+    {
+      "alert_id": "IGTA_CRITICAL_VOTE",
+      "timestamp": "2025-08-12T14:12:44Z",
+      "priority": "HIGH",
+      "deal_id": "IGTA_AgileAlgo_2025",
+      "message": "Critical shareholder vote scheduled for August 19, 2025. Multiple postponements and high redemption rates indicate significant completion risk.",
+      "action_required": "Monitor vote outcome and redemption levels"
+    },
+    {
+      "alert_id": "BLUE_ANT_COMPLETION",
+      "timestamp": "2025-08-12T14:12:44Z",
+      "priority": "MEDIUM",
+      "deal_id": "BlueAnt_BoatRocker_2025",
+      "message": "Blue Ant Media reverse takeover of Boat Rocker Media completed successfully. Now trading as BAMI.TO on TSX.",
+      "action_required": "Monitor post-merger integration and quarterly results"
+    }
+  ],
+  "watchlist": {
+    "companies": ["IGTA", "BAMI.TO", "PRGY"],
+    "keywords": ["reverse merger", "shell company", "SPAC business combination", "proxy vote", "earnout"],
+    "filing_types": ["8-K", "DEF 14A", "DEFM 14A", "SC 13D", "SC 13E3", "Super 8-K"]
+  },
+  "performance_metrics": {
+    "alerts_generated": 2,
+    "deals_tracked": 2,
+    "completion_accuracy": "50%",
+    "timeline_accuracy": "High for Blue Ant (completed as expected), Low for IGTA (multiple delays)"
+  },
+  "regulatory_environment": {
+    "last_updated": "2025-08-12T14:12:44Z",
+    "key_changes": [
+      "New SEC Rule 145a effective July 1, 2024 - requires registration for shell company combinations",
+      "20-day minimum dissemination period for proxy materials",
+      "Enhanced shell company disclosure requirements",
+      "Potential regulatory changes under new 2025 administration"
+    ],
+    "compliance_notes": "All tracked deals have filed required proxy materials. IGTA obtained SEC clearance. Blue Ant satisfied TSX requirements."
+  },
+  "market_insights": {
+    "trends": [
+      "High SPAC redemption rates indicate investor skepticism",
+      "Earnout structures becoming more common to mitigate valuation risk",
+      "Established operating companies showing better completion rates",
+      "Regulatory compliance costs increasing transaction complexity"
+    ],
+    "risk_factors": [
+      "Shell company liquidity challenges",
+      "High volatility in post-merger trading",
+      "Regulatory uncertainty under evolving SEC framework",
+      "Extended transaction timelines becoming more common"
+    ]
+  }
+}

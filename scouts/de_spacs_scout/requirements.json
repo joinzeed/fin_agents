@@ -1,0 +1,182 @@
+{
+  "scout_name": "de_spacs_scout",
+  "description": "Monitor and analyze SPAC de-SPAC transactions, tracking merger announcements, PIPE investments, redemption rates, and post-merger performance with focus on deal quality and valuation analysis",
+  "requirements": {
+    "objectives": [
+      "Track SPAC merger announcements and definitive agreements with target companies",
+      "Monitor PIPE investment commitments and investor quality",
+      "Analyze shareholder redemption rates and impact on deal funding",
+      "Track path to completion through regulatory and shareholder approvals",
+      "Assess post-merger performance and market reception",
+      "Evaluate deal quality metrics including valuation multiples and strategic rationale",
+      "Identify trends in SPAC market performance and investor sentiment"
+    ],
+    "topics": [
+      {
+        "keyword": "SPAC merger announcement",
+        "context": "Special Purpose Acquisition Company announcing business combination with target company",
+        "priority": "high"
+      },
+      {
+        "keyword": "definitive agreement SPAC",
+        "context": "Signed merger agreements between SPACs and target companies",
+        "priority": "high"
+      },
+      {
+        "keyword": "business combination agreement",
+        "context": "Legal agreements for SPAC mergers and acquisitions",
+        "priority": "high"
+      },
+      {
+        "keyword": "PIPE investment SPAC",
+        "context": "Private Investment in Public Equity committed to SPAC deals",
+        "priority": "high"
+      },
+      {
+        "keyword": "SPAC redemption rate",
+        "context": "Percentage of SPAC shareholders redeeming shares before merger completion",
+        "priority": "high"
+      },
+      {
+        "keyword": "SPAC shareholder vote",
+        "context": "Shareholder meetings to approve business combinations",
+        "priority": "high"
+      },
+      {
+        "keyword": "SPAC proxy statement",
+        "context": "SEC filings with merger details and voting information",
+        "priority": "high"
+      },
+      {
+        "keyword": "de-SPAC completion",
+        "context": "Completed SPAC mergers and ticker symbol changes",
+        "priority": "high"
+      },
+      {
+        "keyword": "SPAC trust liquidation",
+        "context": "SPACs liquidating without completing business combinations",
+        "priority": "high"
+      },
+      {
+        "keyword": "SPAC warrant exercise",
+        "context": "Warrant redemption and exercise activity post-merger",
+        "priority": "medium"
+      },
+      {
+        "keyword": "SPAC sponsor promote",
+        "context": "Sponsor share dilution and promote structure impact",
+        "priority": "medium"
+      },
+      {
+        "keyword": "SPAC valuation multiple",
+        "context": "Enterprise value and revenue multiple analysis for SPAC deals",
+        "priority": "high"
+      },
+      {
+        "keyword": "SPAC earnout provision",
+        "context": "Contingent value arrangements and earnout structures",
+        "priority": "medium"
+      },
+      {
+        "keyword": "SPAC extension vote",
+        "context": "Shareholder votes to extend SPAC deadline for finding targets",
+        "priority": "medium"
+      }
+    ],
+    "information_types": [
+      "SPAC merger announcement press releases and 8-K filings",
+      "Definitive agreement terms including valuation and deal structure",
+      "PIPE investor commitments and funding amounts",
+      "Proxy statement filings with detailed merger information",
+      "Shareholder redemption data and trust account balances",
+      "Regulatory approval status and SEC comment letters",
+      "Post-merger trading performance and volume analysis",
+      "Management presentations and investor day materials",
+      "Sponsor background and track record analysis",
+      "Target company financial metrics and growth projections",
+      "Competitive landscape and market positioning analysis",
+      "Risk factors and potential deal complications"
+    ],
+    "schedule": {
+      "frequency": "event-driven",
+      "specific_times": [],
+      "timezone": "EST",
+      "triggers": [
+        "New SPAC merger announcements and LOI signings",
+        "Definitive agreement execution and 8-K filings",
+        "PIPE investment commitment announcements",
+        "Proxy statement filings and amendments",
+        "Shareholder meeting schedules and voting results",
+        "Redemption deadline announcements and results",
+        "SEC approval and effectiveness notifications",
+        "Merger completion and ticker change announcements",
+        "Post-merger earnings releases and guidance updates"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "Event-driven monitoring prioritizing high-value deals with strong PIPE support and low redemption risk",
+      "ranking_factors": [
+        "Target company revenue and growth trajectory",
+        "PIPE investor quality and commitment level",
+        "Sponsor track record and reputation",
+        "Valuation reasonableness and market comparables",
+        "Deal structure and shareholder protections",
+        "Market conditions and SPAC sentiment timing",
+        "Regulatory complexity and approval likelihood"
+      ],
+      "source_preferences": [
+        "Company press releases and SEC EDGAR filings (8-K, S-4, DEF 14A)",
+        "PIPE investor commitment letters and regulatory filings",
+        "Financial news outlets specializing in SPAC coverage",
+        "Sponsor and target company investor presentations",
+        "SEC comment letters and response filings",
+        "Trading data and warrant pricing analysis",
+        "Industry research reports and SPAC market analysis",
+        "Management interview transcripts and conference calls"
+      ]
+    },
+    "constraints": {
+      "time_limit": 30,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "real-time to 7 days for initial analysis",
+      "monitoring_scope": {
+        "geographic_focus": "US-listed SPACs and targets",
+        "market_cap_range": "SPAC trust size $100M+",
+        "exchange_coverage": "NYSE, NASDAQ",
+        "industry_focus": "All sectors with emphasis on technology, healthcare, and financial services"
+      }
+    },
+    "output_preferences": {
+      "format": "structured_analysis",
+      "structure": "spac_deal_comprehensive_analysis",
+      "length": "2500-3500 words per significant deal update",
+      "components": [
+        "SPAC deal overview with key terms and structure",
+        "Target company analysis including financials and market position",
+        "PIPE investment details and investor quality assessment",
+        "Redemption rate analysis and funding adequacy evaluation",
+        "Valuation analysis with comparable company multiples",
+        "Timeline to completion with key milestone tracking",
+        "Risk factors specific to SPAC structure and deal terms",
+        "Post-merger performance outlook and catalyst identification"
+      ],
+      "style": "Analytical and quantitative, focusing on deal mechanics, valuation assessment, and investment risk-reward analysis",
+      "focus_areas": [
+        "Deal completion probability and execution risk",
+        "Valuation fairness and market comparable analysis",
+        "PIPE investor commitment strength and funding certainty",
+        "Redemption rate forecasting and impact on proceeds",
+        "Sponsor alignment and track record evaluation",
+        "Target company growth sustainability and competitive position",
+        "Post-merger catalyst timeline and value creation potential",
+        "Market timing and SPAC sentiment impact on pricing"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

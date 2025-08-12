@@ -1,0 +1,12 @@
+{
+  "scout_name": "bankruptcy_plays_scout",
+  "created_at": "2025-08-12T00:00:00Z",
+  "last_modified": "2025-08-12T00:00:00Z",
+  "version": "1.0",
+  "status": "active",
+  "configured": true,
+  "schedule": {
+    "next_run": null,
+    "frequency": "event_driven"
+  }
+}

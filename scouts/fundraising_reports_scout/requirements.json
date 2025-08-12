@@ -1,0 +1,154 @@
+{
+  "scout_name": "fundraising_reports_scout",
+  "description": "Monitor fundraising activities and capital issuances across Nordic markets, Euronext, and London Stock Exchange, tracking both public and private placements across equity, debt, and convertible instruments",
+  "requirements": {
+    "objectives": [
+      "Track all fundraising activities and capital issuances in Nordic markets, Euronext, and LSE",
+      "Monitor equity raises, debt issuances, and convertible securities across public and private markets",
+      "Provide immediate notifications on new issuances with comprehensive deal details",
+      "Analyze market reception and pricing dynamics for new capital raises",
+      "Track underwriter performance and market share in European capital markets",
+      "Identify trends in fundraising activity and capital market conditions"
+    ],
+    "topics": [
+      {
+        "keyword": "equity fundraising",
+        "context": "Share issuances, rights offerings, private placements in Nordic, Euronext, LSE markets",
+        "priority": "high"
+      },
+      {
+        "keyword": "debt issuance",
+        "context": "Bond offerings, commercial paper, credit facilities in European markets",
+        "priority": "high"
+      },
+      {
+        "keyword": "convertible bonds",
+        "context": "Convertible securities and hybrid instruments in target exchanges",
+        "priority": "high"
+      },
+      {
+        "keyword": "rights offering",
+        "context": "Shareholder rights issues and preferential subscription rights",
+        "priority": "high"
+      },
+      {
+        "keyword": "private placement",
+        "context": "Direct investment and private capital raises",
+        "priority": "high"
+      },
+      {
+        "keyword": "IPO prospectus",
+        "context": "Initial public offerings and new listings",
+        "priority": "high"
+      },
+      {
+        "keyword": "capital increase",
+        "context": "Share capital increases and dilutive issuances",
+        "priority": "high"
+      },
+      {
+        "keyword": "green bonds",
+        "context": "ESG-focused debt issuances and sustainable financing",
+        "priority": "medium"
+      },
+      {
+        "keyword": "warrant issuance",
+        "context": "Equity warrants and derivative securities",
+        "priority": "medium"
+      },
+      {
+        "keyword": "underwriting syndicate",
+        "context": "Investment bank participation in capital raises",
+        "priority": "medium"
+      }
+    ],
+    "information_types": [
+      "Capital raise announcements and pricing details",
+      "Prospectus filings and regulatory submissions",
+      "Underwriter appointments and syndicate formation",
+      "Use of proceeds statements and strategic rationale",
+      "Market reception and trading performance post-issuance",
+      "Regulatory approvals and shareholder approvals",
+      "Credit ratings and risk assessments",
+      "Comparable transaction analysis and market conditions",
+      "Management commentary and investor guidance",
+      "Exchange announcements and listing requirements"
+    ],
+    "schedule": {
+      "frequency": "daily",
+      "specific_times": ["07:00", "12:00", "17:00"],
+      "timezone": "CET",
+      "triggers": [
+        "New regulatory filings for capital raises",
+        "Pricing announcements for public offerings",
+        "Exchange notifications of new listings",
+        "Major underwriter appointments",
+        "Significant market reactions to new issuances"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "All capital market activities in Nordic, Euronext, and LSE with emphasis on size and market impact",
+      "ranking_factors": [
+        "Deal size and relative importance to issuer",
+        "Market reception and pricing dynamics",
+        "Strategic significance of the capital raise",
+        "Quality and reputation of underwriting syndicate",
+        "Innovative structures or market firsts",
+        "Cross-border or multi-exchange transactions"
+      ],
+      "source_preferences": [
+        "Exchange official announcements (Nasdaq Nordic, Euronext, LSE)",
+        "Regulatory filings and prospectus documents",
+        "Company press releases and investor communications",
+        "Underwriter research reports and league tables",
+        "Financial news services (Reuters, Bloomberg, Financial Times)",
+        "Specialized capital markets publications",
+        "Credit rating agency reports and updates"
+      ]
+    },
+    "constraints": {
+      "time_limit": 60,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "24 hours",
+      "geographic_scope": {
+        "primary_exchanges": ["Nasdaq Nordic", "Euronext", "London Stock Exchange"],
+        "countries": ["Denmark", "Finland", "Iceland", "Norway", "Sweden", "Netherlands", "Belgium", "France", "Portugal", "Ireland", "Italy", "United Kingdom"],
+        "minimum_deal_size": "EUR 10 million equivalent"
+      }
+    },
+    "output_preferences": {
+      "format": "structured_deal_report",
+      "structure": "deal_by_deal_analysis",
+      "length": "2500-3500 words total",
+      "components": [
+        "Executive summary of new issuances and market activity",
+        "Deal-by-deal breakdown with key metrics table",
+        "Company and exchange details for each transaction",
+        "Issuance type classification and structure analysis",
+        "Amount raised, pricing, and market terms",
+        "Use of proceeds and strategic rationale",
+        "Lead underwriters and syndicate composition",
+        "Market reaction and post-issuance performance",
+        "Regulatory timeline and approval status",
+        "Comparative analysis and market trends"
+      ],
+      "style": "Professional capital markets analysis with focus on transaction details and market implications",
+      "focus_areas": [
+        "Deal structure and pricing mechanics",
+        "Market reception and investor demand",
+        "Underwriter performance and market share",
+        "Use of proceeds and strategic fit",
+        "Regulatory compliance and timeline",
+        "Cross-market trends and sector analysis",
+        "Credit quality and risk assessment",
+        "Innovation in deal structures or terms"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

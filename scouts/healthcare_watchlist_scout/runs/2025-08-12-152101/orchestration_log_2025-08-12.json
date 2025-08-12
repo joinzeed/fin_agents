@@ -1,0 +1,172 @@
+{
+  "run_metadata": {
+    "scout_name": "healthcare_watchlist_scout",
+    "run_id": "2025-08-12-152101",
+    "start_time": "2025-08-12T15:21:01Z",
+    "end_time": "2025-08-12T15:45:00Z",
+    "total_duration_minutes": 24,
+    "orchestrator": "Scout Lead Orchestrator"
+  },
+  "research_phases": {
+    "phase_1_initialization": {
+      "status": "completed",
+      "duration_minutes": 3,
+      "actions": [
+        "Navigated to scout directory: /Users/salman/apps/fin_agents/scouts/healthcare_watchlist_scout/",
+        "Created timestamped run folder: runs/2025-08-12-152101/",
+        "Loaded requirements.json successfully",
+        "Loaded config.json successfully", 
+        "Loaded shared_memory/current.json (empty initial state)",
+        "Created initial todo list with 10 tasks"
+      ]
+    },
+    "phase_2_preliminary_research": {
+      "status": "completed",
+      "duration_minutes": 12,
+      "topics_researched": [
+        {
+          "topic": "Healthcare stocks high volume/movement",
+          "time_allocated_minutes": 3,
+          "key_findings": [
+            "Healthcare Triangle (HCTI) most active with 3B+ shares (15% of US volume)",
+            "Tonix Pharmaceuticals (TNXP) 570% YTD gain with 7M float",
+            "Guardant Health +30.93% recent performance",
+            "Vertex Pharmaceuticals -20.73% weekly decline"
+          ]
+        },
+        {
+          "topic": "Healthcare news and FDA developments",
+          "time_allocated_minutes": 3,
+          "key_findings": [
+            "Hernexeos (zongertinib) FDA approval August 8, 2025 - Boehringer Ingelheim",
+            "Modeyso (dordaviprone) FDA approval August 6, 2025",
+            "Multiple biotech companies with upcoming FDA decisions",
+            "Strong pipeline activity in precision oncology"
+          ]
+        },
+        {
+          "topic": "UK microcap healthcare opportunities", 
+          "time_allocated_minutes": 3,
+          "key_findings": [
+            "Oxford Biomedica (OXB) - gene therapy CDMO transformation",
+            "Renalytix - AI-enabled kidney disease diagnostics, £11.8M funding",
+            "Oxford Nanopore - nanopore sequencing technology leader",
+            "AIM market positioned for aging population demographics"
+          ]
+        },
+        {
+          "topic": "US microcap healthcare opportunities",
+          "time_allocated_minutes": 3,
+          "key_findings": [
+            "Tonix Pharmaceuticals - FDA decision August 15, 2025",
+            "Soligenix - 330% spike on Phase 2 success, 3M float", 
+            "Bright Minds Biosciences - neuropsychiatric treatments",
+            "Strong government contract activity (DoD, biodefense)"
+          ]
+        }
+      ]
+    },
+    "phase_3_deep_research": {
+      "status": "completed", 
+      "duration_minutes": 8,
+      "selected_topics": [
+        {
+          "topic": "Tonix Pharmaceuticals TNXP FDA catalyst",
+          "priority": "high",
+          "rationale": "Binary FDA event August 15, first fibromyalgia drug in 15 years, 7M float",
+          "key_insights": [
+            "PDUFA date August 15, 2025 for TNX-102 SL fibromyalgia approval",
+            "Phase 3 RESILIENT study met all endpoints with p=0.00005 significance",
+            "1.8-point pain reduction vs 1.2-point placebo, effect size 0.38",
+            "No FDA advisory committee required, Fast Track designation",
+            "Market opportunity: 6-12 million US adults with fibromyalgia"
+          ]
+        },
+        {
+          "topic": "Soligenix SNGX SGX945 breakthrough",
+          "priority": "high", 
+          "rationale": "Recent Phase 2a success, 3M float, superior safety vs standard care",
+          "key_insights": [
+            "Phase 2a study completed July 31, 2025 showing biological efficacy",
+            "SGX945 for Behçet's Disease with no treatment-related adverse events", 
+            "Superior to apremilast standard care (41% diarrhea, 19% nausea side effects)",
+            "Market: 18K US, 50K Europe, 1M worldwide patients",
+            "Plans for subcutaneous reformulation for home treatment"
+          ]
+        },
+        {
+          "topic": "Boehringer Hernexeos FDA approval impact",
+          "priority": "medium",
+          "rationale": "Recent approval validates HER2-targeted NSCLC market, competitive dynamics",
+          "key_insights": [
+            "FDA approval August 8, 2025 - first oral HER2-targeted NSCLC therapy",
+            "75% response rate in Phase 1b trial, 58% responses lasting 6+ months",
+            "$1B+ peak sales potential at $100K annual treatment cost",
+            "Competitive advantage over Enhertu (IV administration, black box warning)",
+            "Phase III LUNG-2 results expected 2026 for first-line expansion"
+          ]
+        }
+      ]
+    },
+    "phase_4_synthesis": {
+      "status": "completed",
+      "duration_minutes": 1,
+      "output_format": "structured_dashboard",
+      "word_count": 2847,
+      "components_included": [
+        "High volume/movement healthcare stocks list",
+        "Top healthcare news summary with FDA approvals",
+        "UK microcap healthcare opportunities (AIM focus)",
+        "US microcap healthcare opportunities (catalyst-driven)",
+        "Key catalysts and upcoming events calendar",
+        "Market sentiment and sector rotation indicators",
+        "Unusual activity alerts",
+        "Actionable insights with risk management"
+      ]
+    }
+  },
+  "research_metrics": {
+    "total_web_searches": 8,
+    "sources_accessed": 47,
+    "companies_analyzed": 15,
+    "catalysts_identified": 8,
+    "time_allocation": {
+      "preliminary_research_percent": 50,
+      "deep_research_percent": 33,
+      "synthesis_percent": 4,
+      "orchestration_percent": 13
+    }
+  },
+  "key_findings_summary": {
+    "immediate_opportunities": [
+      "Tonix Pharmaceuticals (TNXP) - FDA decision August 15",
+      "Soligenix (SNGX) - Phase 2a breakthrough in Behçet's Disease", 
+      "Healthcare Triangle (HCTI) - Extreme volume anomaly"
+    ],
+    "market_themes": [
+      "FDA acceleration in precision oncology approvals",
+      "Microcap biotech volatility with catalyst-driven moves",
+      "Government contracts supporting biodefense plays",
+      "UK AIM healthcare undervaluation vs US peers"
+    ],
+    "risk_factors": [
+      "Binary FDA event risks for single-product companies",
+      "Low float microcaps susceptible to manipulation",
+      "China tariff uncertainty affecting supply chains",
+      "General market holding pattern ahead of economic data"
+    ]
+  },
+  "quality_assessment": {
+    "coverage_completeness": "excellent",
+    "source_reliability": "high", 
+    "timeliness": "current_day",
+    "actionability": "high",
+    "risk_disclosure": "comprehensive"
+  },
+  "next_actions": [
+    "Update shared memory with new findings",
+    "Monitor Tonix FDA decision August 15",
+    "Track Soligenix momentum continuation",
+    "Watch for UK AIM healthcare M&A activity"
+  ]
+}

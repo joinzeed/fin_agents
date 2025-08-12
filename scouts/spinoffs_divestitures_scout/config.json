@@ -1,0 +1,14 @@
+{
+  "scout_name": "spinoffs_divestitures_scout",
+  "version": "1.0.0",
+  "created_date": "2025-08-12",
+  "description": "Automated monitoring system for tracking corporate spin-offs and divestitures, including announcement detection, timeline updates, and structural analysis",
+  "status": "active",
+  "last_updated": "2025-08-12",
+  "metadata": {
+    "domain": "corporate_actions",
+    "focus": "spin_offs_and_divestitures",
+    "complexity": "high",
+    "priority": "medium"
+  }
+}

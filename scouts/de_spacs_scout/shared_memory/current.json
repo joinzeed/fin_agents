@@ -1,0 +1,112 @@
+{
+  "scout_name": "de_spacs_scout",
+  "last_updated": "2025-08-12T14:45:30Z",
+  "active_deals": {
+    "BOXABL_FGMC": {
+      "spac_name": "FG Merger II Corp",
+      "ticker": "FGMC", 
+      "target_company": "Boxabl Inc",
+      "announced_date": "2025-08-05",
+      "deal_value": 3500000000,
+      "deal_structure": "350M shares at $10 each",
+      "spac_trust_size": 80000000,
+      "pipe_committed": 0,
+      "pipe_disclosed": false,
+      "estimated_redemption_rate": 70,
+      "estimated_proceeds": 24000000,
+      "minimum_cash_condition": false,
+      "completion_probability": "LOW",
+      "risk_assessment": "HIGH - Severe funding gap without PIPE",
+      "investment_rating": "AVOID",
+      "next_milestone": "PIPE financing announcement",
+      "target_completion": "Q4-2025"
+    }
+  },
+  "completed_deals": {},
+  "terminated_deals": {},
+  "tracking_summary": {
+    "total_deals_monitored": 1,
+    "active_count": 1,
+    "completed_count": 0,
+    "terminated_count": 0,
+    "last_new_deal": "2025-08-05 - Boxabl/FG Merger II $3.5B",
+    "next_key_milestone": "Boxabl PIPE financing announcement",
+    "total_pipe_committed": 0,
+    "average_redemption_rate": 90
+  },
+  "recent_alerts": [
+    {
+      "date": "2025-08-12",
+      "type": "DEAL_RISK",
+      "deal": "Boxabl-FG Merger II",
+      "alert": "Critical funding gap - $3.5B valuation vs $24M potential proceeds without PIPE financing",
+      "priority": "HIGH"
+    },
+    {
+      "date": "2025-08-12", 
+      "type": "MARKET_TREND",
+      "alert": "SPAC redemption rates averaging 90%+ creating systemic funding challenges",
+      "priority": "MEDIUM"
+    },
+    {
+      "date": "2025-08-12",
+      "type": "REGULATORY",
+      "alert": "Inline XBRL tagging requirement effective June 30, 2025",
+      "priority": "MEDIUM"
+    }
+  ],
+  "watchlist": {
+    "spacs": ["FG Merger II Corp (FGMC)", "Highview Merger Corp (HVMCU)"],
+    "target_companies": ["Boxabl Inc", "Oklo Inc"],
+    "pipe_investors": [],
+    "sponsors": ["FG Merger II management team"],
+    "keywords": [
+      "SPAC merger",
+      "business combination",
+      "definitive agreement",
+      "PIPE investment",
+      "redemption rate",
+      "de-SPAC"
+    ],
+    "filing_types": ["8-K", "S-4", "DEF 14A", "424B3", "SC 13D", "SC TO-I"]
+  },
+  "performance_metrics": {
+    "alerts_generated": 3,
+    "deals_tracked": 1,
+    "completion_accuracy": null,
+    "timeline_accuracy": null,
+    "redemption_forecast_accuracy": null,
+    "valuation_assessment_accuracy": null,
+    "research_runs_completed": 1,
+    "last_comprehensive_analysis": "2025-08-12"
+  },
+  "market_context": {
+    "spac_market_sentiment": "cautiously_positive",
+    "recent_redemption_trends": {
+      "average_rate": 90,
+      "trend": "extreme_high",
+      "impact": "systemic_funding_crisis",
+      "solutions": ["convertible_debt", "forward_purchase_agreements", "enhanced_pipe"]
+    },
+    "pipe_investor_activity": {
+      "market_condition": "selective",
+      "investor_quality": "institutional_focused",
+      "terms_evolution": "enhanced_protections",
+      "timeline": "2-3_weeks_typical"
+    },
+    "regulatory_environment": "enhanced_disclosure",
+    "market_trends": {
+      "spac_4_0_evolution": "quality_focus",
+      "valuation_discipline": "conservative_multiples",
+      "sponsor_quality": "experienced_preferred",
+      "performance_outlook": "early_improvement_indicators"
+    },
+    "2025_market_data": {
+      "ytd_spac_ipos": 58,
+      "ytd_deal_volume": 7710000000,
+      "announced_despacs": 9,
+      "despac_deal_volume": 5720000000,
+      "median_ev_revenue_multiple": 2.5
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "scout_name": "healthcare_watchlist_scout",
+  "description": "Monitor healthcare stocks with high volume (1M+ shares) or significant price movement (+15%) in US and UK markets, track top healthcare news, and focus on microcap opportunities in the healthcare sector",
+  "requirements": {
+    "objectives": [
+      "Identify healthcare stocks with morning volume of 1M+ shares or +15% price movement",
+      "Monitor top healthcare news and developments",
+      "Track specified portfolio companies in healthcare sector",
+      "Focus on UK microcaps and US microcaps in healthcare",
+      "Identify key catalysts and news drivers affecting healthcare stocks",
+      "Provide daily morning scan with unusual activity alerts"
+    ],
+    "topics": [
+      {
+        "keyword": "healthcare stocks high volume",
+        "context": "Healthcare stocks with 1M+ share volume or +15% price movement",
+        "priority": "high"
+      },
+      {
+        "keyword": "healthcare news",
+        "context": "Top healthcare industry news and developments",
+        "priority": "high"
+      },
+      {
+        "keyword": "UK microcap healthcare",
+        "context": "Small-cap healthcare companies listed in UK markets",
+        "priority": "high"
+      },
+      {
+        "keyword": "US microcap healthcare",
+        "context": "Small-cap healthcare companies listed in US markets",
+        "priority": "high"
+      },
+      {
+        "keyword": "healthcare catalysts",
+        "context": "Clinical trials, FDA approvals, regulatory decisions, earnings",
+        "priority": "high"
+      },
+      {
+        "keyword": "biotech stock movement",
+        "context": "Biotech and pharmaceutical stock price movements and volume",
+        "priority": "medium"
+      },
+      {
+        "keyword": "medical device stocks",
+        "context": "Medical device company stock movements and news",
+        "priority": "medium"
+      },
+      {
+        "keyword": "healthcare earnings",
+        "context": "Healthcare company earnings reports and guidance",
+        "priority": "medium"
+      },
+      {
+        "keyword": "pharmaceutical partnerships",
+        "context": "Drug development partnerships and licensing deals",
+        "priority": "medium"
+      },
+      {
+        "keyword": "healthcare M&A",
+        "context": "Mergers and acquisitions in healthcare sector",
+        "priority": "medium"
+      }
+    ],
+    "information_types": [
+      "Stock price movements and volume data",
+      "Healthcare industry news and developments",
+      "Clinical trial results and updates",
+      "Regulatory approvals and decisions", 
+      "Earnings reports and financial updates",
+      "Partnership and acquisition announcements",
+      "Management guidance and conference calls",
+      "Analyst upgrades/downgrades and price targets",
+      "Insider trading activity",
+      "Sector rotation and institutional flows"
+    ],
+    "schedule": {
+      "frequency": "daily",
+      "specific_times": ["09:00"],
+      "timezone": "EST",
+      "triggers": [
+        "Healthcare stocks with 1M+ volume or +15% price movement",
+        "Major healthcare news breaking",
+        "Portfolio company significant updates",
+        "Unusual microcap healthcare activity"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "High-impact volume/price movements and key healthcare developments",
+      "ranking_factors": [
+        "Volume threshold (1M+ shares priority)",
+        "Price movement magnitude (+15% priority)",
+        "Market cap focus on microcaps",
+        "Geographic focus (US and UK markets)",
+        "News impact and catalyst significance",
+        "Portfolio company relevance"
+      ],
+      "source_preferences": [
+        "Real-time market data feeds (volume and price)",
+        "Healthcare-focused news outlets (BioPharma Dive, Fierce Biotech, STAT News)",
+        "Financial news services (Bloomberg, Reuters, MarketWatch)",
+        "Company press releases and SEC filings",
+        "UK market data and LSE announcements",
+        "Clinical trial databases and regulatory updates",
+        "Analyst research and institutional reports"
+      ]
+    },
+    "constraints": {
+      "time_limit": 60,
+      "source_restrictions": [],
+      "depth": "moderate",
+      "recency_window": "24 hours",
+      "screening_criteria": {
+        "volume_minimum": "1M shares",
+        "price_movement_minimum": "+15%",
+        "geographic_focus": "US and UK markets",
+        "sector_focus": "Healthcare (biotech, pharma, medical devices, healthcare services)",
+        "market_cap_focus": "Microcaps preferred but all sizes included for volume/movement criteria"
+      }
+    },
+    "output_preferences": {
+      "format": "structured_dashboard",
+      "structure": "daily_morning_briefing",
+      "length": "2000-3000 words total",
+      "components": [
+        "High volume/movement healthcare stocks list with key metrics",
+        "Top healthcare news summary with impact analysis",
+        "Portfolio company updates and developments",
+        "UK microcap healthcare movers and shakers",
+        "US microcap healthcare opportunities",
+        "Key catalysts and upcoming events calendar",
+        "Market sentiment and sector rotation indicators"
+      ],
+      "style": "Concise and actionable, focusing on trading and investment opportunities",
+      "focus_areas": [
+        "Unusual volume and price activity analysis",
+        "News catalyst identification and impact assessment",
+        "Microcap opportunity screening",
+        "Cross-market (US/UK) comparative analysis",
+        "Risk factors and technical levels",
+        "Institutional activity and sentiment shifts"
+      ]
+    },
+    "portfolio_companies": {
+      "note": "Portfolio companies to be specified by user - placeholder for future configuration",
+      "companies": []
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

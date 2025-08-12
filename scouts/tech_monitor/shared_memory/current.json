@@ -1,0 +1,107 @@
+{
+  "last_update": "2025-07-31T21:30:00Z",
+  "key_insights": [
+    {
+      "date": "2025-07-31",
+      "topic": "GPT-5 Launch Confirmed",
+      "insight": "GPT-5 launches August 1, 2025 with 20M token context, autonomous agents, and 10x GPT-4 performance. Mini/nano versions planned. Internal testing complete.",
+      "importance": "high",
+      "expiry": "2025-10-31"
+    },
+    {
+      "date": "2025-07-31",
+      "topic": "Anthropic Valuation Explosion",
+      "insight": "Anthropic nearing $170B valuation (3x from March $61.5B) with $3-5B Iconiq-led round. Middle Eastern capital now accepted. 58x revenue multiple signals AI bubble.",
+      "importance": "high",
+      "expiry": "2026-01-31"
+    },
+    {
+      "date": "2025-07-31",
+      "topic": "Amazon AWS AI Revenue Surge",
+      "insight": "Q2 2025: AWS $30.72B (16.9% YoY), $26B AI infrastructure investment. Bedrock AgentCore launched. Maintaining 29% cloud market share vs Azure/Google pressure.",
+      "importance": "high",
+      "expiry": "2025-10-31"
+    },
+    {
+      "date": "2025-07-31",
+      "topic": "Apple AI Strategy Lag",
+      "insight": "Q3 2025: Services $27.5B but Apple 1-2 years behind in AI. Needs CapEx increase from $12B to $30-50B. Apple Foundation Model launched June 2025 with limited impact.",
+      "importance": "high",
+      "expiry": "2025-12-31"
+    },
+    {
+      "date": "2025-07-31",
+      "topic": "Meta Llama 4 Open-Source Dominance",
+      "insight": "Llama 4 Scout/Maverick first open-weight multimodal models with 10M token context, beating GPT-4o. 650M+ downloads, 600M Meta AI MAU challenging ChatGPT.",
+      "importance": "high",
+      "expiry": "2026-01-31"
+    },
+    {
+      "date": "2025-07-30",
+      "topic": "OpenAI Corporate Transformation",
+      "insight": "OpenAI faces critical December 31, 2025 deadline for for-profit conversion tied to SoftBank funding. Microsoft partnership restructuring enables IPO pathway.",
+      "importance": "high",
+      "expiry": "2026-01-31"
+    },
+    {
+      "date": "2025-07-30",
+      "topic": "Google Defense Expansion",
+      "insight": "Google-SAIC 'AI at the Edge' partnership announced July 30. Pentagon AI contracts up to $200M each. Ironwood TPU offers 42.5 Exaflops compute power.",
+      "importance": "medium",
+      "expiry": "2025-10-30"
+    },
+    {
+      "date": "2025-07-30",
+      "topic": "AI M&A Regulatory Scrutiny",
+      "insight": "DOJ investigating Google-Character.AI $2.7B deal structure. 'Reverse acqui-hire' patterns attracting antitrust scrutiny globally.",
+      "importance": "medium",
+      "expiry": "2025-12-19"
+    }
+  ],
+  "tracked_metrics": {
+    "anthropic_valuation": "$170B (pending)",
+    "aws_revenue": "$30.72B quarterly",
+    "apple_services_revenue": "$27.5B quarterly",
+    "meta_ai_users": "600 million MAU",
+    "netflix_subscribers": "301.6 million",
+    "llama_downloads": "650+ million total",
+    "ai_sector_funding": "$59.6B Q1 2025"
+  },
+  "upcoming_events": [
+    {
+      "date": "2025-08-01",
+      "event": "GPT-5 Launch Day",
+      "significance": "Industry-defining AI model release with 20M token context and autonomous agents"
+    },
+    {
+      "date": "2025-08-15",
+      "event": "Anthropic Funding Round Closure Expected",
+      "significance": "$170B valuation confirmation, Iconiq Capital lead"
+    },
+    {
+      "date": "2025-10-06",
+      "event": "OpenAI DevDay 2025 Main Event",
+      "significance": "GPT-5 advanced features and enterprise offerings"
+    },
+    {
+      "date": "2025-12-19",
+      "event": "UK CMA Character.AI Decision Deadline",
+      "significance": "Precedent for AI M&A 'reverse acqui-hire' regulations"
+    },
+    {
+      "date": "2025-12-31",
+      "event": "OpenAI For-Profit Conversion Deadline",
+      "significance": "Critical for SoftBank funding and IPO pathway"
+    },
+    {
+      "date": "2025-12-31",
+      "event": "Netflix In-House Ad Platform Launch",
+      "significance": "Full transition from Microsoft partnership to proprietary system"
+    }
+  ],
+  "retention_policy": {
+    "high_importance_retention": "6 months",
+    "medium_importance_retention": "3 months",
+    "low_importance_retention": "1 month"
+  }
+}

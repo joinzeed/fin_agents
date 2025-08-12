@@ -1,0 +1,12 @@
+{
+  "scout_name": "reverse_mergers_scout",
+  "created_at": "2025-08-12T00:00:00Z",
+  "last_modified": "2025-08-12T00:00:00Z",
+  "version": "1.0",
+  "status": "active",
+  "configured": true,
+  "schedule": {
+    "next_run": "event-driven",
+    "frequency": "event-driven"
+  }
+}

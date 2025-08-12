@@ -1,0 +1,130 @@
+{
+  "scout_name": "spinoffs_divestitures_scout",
+  "description": "Monitor and track corporate spin-offs and divestitures from announcement through completion, providing comprehensive analysis of transaction structure, timelines, and investment implications",
+  "requirements": {
+    "objectives": [
+      "Identify and track new spin-off and divestiture announcements",
+      "Monitor timeline updates and key milestones for announced transactions",
+      "Analyze transaction structure, terms, and completion requirements",
+      "Assess investment thesis and opportunities for both parent and SpinCo entities",
+      "Track regulatory approvals and potential roadblocks",
+      "Monitor market reception and analyst commentary on transactions"
+    ],
+    "topics": [
+      {
+        "keyword": "spin-off announcement",
+        "context": "Corporate announcements of intent to spin off subsidiaries or business units",
+        "priority": "high"
+      },
+      {
+        "keyword": "divestiture announcement",
+        "context": "Corporate announcements of asset sales, subsidiary sales, or business unit divestitures",
+        "priority": "high"
+      },
+      {
+        "keyword": "SpinCo",
+        "context": "References to spin-off companies or entities being spun off",
+        "priority": "high"
+      },
+      {
+        "keyword": "distribution ratio",
+        "context": "Shareholder distribution terms and ratios for spin-off transactions",
+        "priority": "medium"
+      },
+      {
+        "keyword": "Form 10 registration",
+        "context": "SEC filings related to spin-off registrations and regulatory approvals",
+        "priority": "medium"
+      },
+      {
+        "keyword": "tax-free spin-off",
+        "context": "Tax treatment and implications of spin-off transactions",
+        "priority": "medium"
+      },
+      {
+        "keyword": "when-issued trading",
+        "context": "Pre-distribution trading of spin-off shares",
+        "priority": "medium"
+      },
+      {
+        "keyword": "record date",
+        "context": "Key dates for spin-off eligibility and distribution",
+        "priority": "medium"
+      },
+      {
+        "keyword": "distribution date",
+        "context": "Actual spin-off completion and share distribution dates",
+        "priority": "high"
+      },
+      {
+        "keyword": "activist pressure spin-off",
+        "context": "Spin-offs driven by activist investor campaigns",
+        "priority": "low"
+      }
+    ],
+    "schedule": {
+      "frequency": "event-driven",
+      "specific_times": [],
+      "triggers": [
+        "New spin-off or divestiture announcements",
+        "Timeline updates or changes to existing transactions",
+        "Regulatory filing updates (Form 10, proxy statements)",
+        "Distribution date confirmations",
+        "Transaction completion notifications",
+        "Significant analyst commentary or market reactions"
+      ]
+    },
+    "priorities": {
+      "topic_rankings": {
+        "new_announcements": 1,
+        "timeline_updates": 2,
+        "regulatory_filings": 3,
+        "transaction_structure": 4,
+        "market_commentary": 5
+      },
+      "source_preferences": [
+        "SEC EDGAR filings",
+        "Corporate press releases",
+        "Financial news wires (Reuters, Bloomberg, AP)",
+        "Analyst reports and research notes",
+        "Corporate earnings calls and investor presentations",
+        "Regulatory approval notices"
+      ]
+    },
+    "constraints": {
+      "time_limit": "45 minutes per monitoring run",
+      "source_restrictions": [
+        "Focus on publicly traded companies",
+        "Minimum transaction size of $100M enterprise value",
+        "Exclude routine asset sales under $50M"
+      ],
+      "depth": "deep"
+    },
+    "output_preferences": {
+      "format": "detailed",
+      "length": "1500-2500 words per significant transaction",
+      "focus_areas": [
+        "Transaction overview and strategic rationale",
+        "Parent company and SpinCo business profiles",
+        "Deal structure and shareholder terms",
+        "Timeline and regulatory requirements",
+        "Tax implications and treatment",
+        "Investment thesis and opportunity assessment",
+        "Risk factors and potential obstacles",
+        "Analyst commentary and market reception"
+      ],
+      "output_structure": {
+        "executive_summary": "Key transaction highlights and current status",
+        "transaction_details": {
+          "parent_company": "Company profile, rationale, retained ownership",
+          "spinco_details": "Business profile, management, financials, market position",
+          "transaction_structure": "Distribution ratio, terms, conditions",
+          "timeline": "Key dates, milestones, regulatory requirements",
+          "tax_implications": "Tax treatment for shareholders and entities",
+          "investment_thesis": "Value creation opportunity, catalysts, risks"
+        },
+        "monitoring_alerts": "Priority updates requiring immediate attention"
+      }
+    }
+  }
+}

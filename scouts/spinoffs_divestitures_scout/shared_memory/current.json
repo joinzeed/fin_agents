@@ -1,0 +1,76 @@
+{
+  "last_updated": "2025-08-12T15:06:46Z",
+  "active_transactions": {
+    "dupont_electronics": {
+      "parent_company": "DuPont de Nemours, Inc.",
+      "parent_ticker": "DD",
+      "spinco_name": "Qnity Electronics, Inc.",
+      "status": "pending",
+      "target_completion": "2025-11-01",
+      "form_10_status": "filed",
+      "business_focus": "semiconductor_materials",
+      "2024_revenue": "5.93B",
+      "priority": "high"
+    }
+  },
+  "monitoring_status": {
+    "last_scan": "2025-08-12T15:06:46Z",
+    "next_scheduled_scan": "2025-08-19T15:06:46Z",
+    "total_transactions_tracked": 2,
+    "active_alerts": [
+      "DuPont Form 10 effectiveness pending",
+      "DuPont distribution ratio disclosure pending"
+    ]
+  },
+  "transaction_archive_index": [
+    {
+      "transaction_id": "holcim_amrize_2025",
+      "parent_company": "Holcim Ltd",
+      "spinco_name": "Amrize Inc.",
+      "completion_date": "2025-06-23",
+      "status": "completed_successfully",
+      "distribution_ratio": "1:1",
+      "tax_treatment": "tax_free"
+    }
+  ],
+  "key_metrics": {
+    "announcements_this_month": 1,
+    "completed_transactions": 1,
+    "average_completion_time": "6_months",
+    "success_rate": "100%"
+  },
+  "watchlist": {
+    "companies_of_interest": [
+      "DuPont (DD) - Electronics spin-off pending",
+      "Technology sector for AI-driven spin-offs",
+      "Infrastructure companies for divestiture opportunities"
+    ],
+    "pending_announcements": [
+      "DuPont distribution ratio disclosure",
+      "Q3 earnings season announcements"
+    ],
+    "upcoming_distributions": [
+      {
+        "company": "DuPont/Qnity Electronics",
+        "target_date": "2025-11-01",
+        "status": "form_10_pending"
+      }
+    ]
+  },
+  "market_insights": {
+    "spin_off_performance": "2x_average_returns_historically",
+    "dealmaker_activity": "48%_considering_divestitures",
+    "regulatory_environment": "supportive_sec_processes",
+    "key_trends": [
+      "Technology sector spin-offs increasing",
+      "Tax-free structures preferred",
+      "Pure-play value creation focus"
+    ]
+  },
+  "retention_policy": {
+    "active_transactions": "until_completion_plus_90_days",
+    "completed_transactions": "12_months_post_completion",
+    "market_insights": "6_months_rolling",
+    "last_cleanup": "2025-08-12T15:06:46Z"
+  }
+}

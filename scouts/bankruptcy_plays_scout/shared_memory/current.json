@@ -1,0 +1,133 @@
+{
+  "last_updated": "2025-08-12T14:58:00Z",
+  "active_cases": [
+    {
+      "case_name": "Made Event LLC / Avant Gardner LLC",
+      "case_numbers": ["25-11442", "25-11443"],
+      "court": "D. Delaware",
+      "filed_date": "2025-08-04",
+      "assets_range": "$50M-$100M",
+      "liabilities_range": "$100M-$500M",
+      "industry": "Entertainment/Live Events",
+      "stage": "initial_filing",
+      "secured_debt": "$155M+",
+      "dip_financing": "$45.8M",
+      "emergence_probability": "medium_low",
+      "key_issues": ["regulatory_permitting", "operational_disruption", "liquidity_crisis"]
+    },
+    {
+      "case_name": "TPI Composites Inc.",
+      "case_numbers": ["pending"],
+      "court": "S.D. Texas",
+      "filed_date": "2025-08-11", 
+      "total_debt": "$616.6M",
+      "industry": "Wind Energy Components",
+      "stage": "initial_filing",
+      "dip_financing": "$82.5M",
+      "dip_provider": "Oaktree Capital Management",
+      "emergence_probability": "medium_high",
+      "key_strengths": ["strategic_position", "experienced_advisors", "lender_support"]
+    }
+  ],
+  "recent_filings": [
+    {
+      "company": "Made Event LLC",
+      "filed_date": "2025-08-04",
+      "court": "D. Delaware",
+      "assets": "$50M-$100M",
+      "industry": "Entertainment"
+    },
+    {
+      "company": "TPI Composites Inc.",
+      "filed_date": "2025-08-11",
+      "court": "S.D. Texas", 
+      "debt": "$616.6M",
+      "industry": "Wind Energy"
+    }
+  ],
+  "court_calendar": [
+    {
+      "court": "D. Delaware",
+      "upcoming_milestones": ["first_day_motions", "dip_approval"],
+      "cases": ["Made Event LLC", "Avant Gardner LLC"]
+    },
+    {
+      "court": "S.D. Texas",
+      "upcoming_milestones": ["asset_sale_timeline", "plan_development"],
+      "cases": ["TPI Composites"]
+    }
+  ],
+  "emergence_pipeline": [
+    {
+      "company": "Spirit Airlines",
+      "emerged_date": "2025-02-23",
+      "timeline_days": 87,
+      "structure": "prearranged_chapter_11",
+      "success_factors": ["creditor_support", "experienced_counsel", "operational_continuity"]
+    },
+    {
+      "company": "JOANN Inc.",
+      "emerged_date": "2025-07-16", 
+      "plan_confirmed": "2025-07-10",
+      "court": "Delaware",
+      "status": "successfully_emerged"
+    }
+  ],
+  "tracking_metrics": {
+    "total_active_cases": 2,
+    "cases_by_chapter": {
+      "chapter_11": 2,
+      "chapter_7": 0
+    },
+    "cases_by_stage": {
+      "initial_filing": 2,
+      "plan_development": 0,
+      "confirmation_process": 0,
+      "emergence_pending": 0
+    },
+    "recovery_analysis": {
+      "high_probability_emergence": 0,
+      "medium_probability_emergence": 2,
+      "likely_liquidation": 0
+    }
+  },
+  "professional_teams": {
+    "law_firms": [
+      {"name": "Young Conaway Stargatt & Taylor", "cases": ["Avant Gardner"], "specialty": "Delaware_bankruptcy"},
+      {"name": "Weil Gotshal & Manges", "cases": ["TPI Composites"], "specialty": "large_corporate_restructuring"},
+      {"name": "Sullivan & Cromwell", "cases": ["TPI Composites"], "role": "lender_counsel"},
+      {"name": "Davis Polk", "recent_success": "Spirit Airlines 87-day emergence"}
+    ],
+    "investment_banks": [
+      {"name": "Jefferies", "cases": ["TPI Composites"], "role": "financial_advisor"},
+      {"name": "Moelis & Company", "cases": ["TPI Composites"], "role": "lender_advisor"}
+    ],
+    "restructuring_advisors": [
+      {"name": "Alvarez & Marsal", "cases": ["TPI Composites"], "market_position": "leading"},
+      {"name": "Houlihan Lokey", "market_share": "number_1_global", "experience": "1800+ cases, $3.8T debt"},
+      {"name": "Aurora Management Partners", "recent_appointment": "Americas Gardening Resource CRO"}
+    ],
+    "valuation_firms": [
+      {"name": "Kroll", "services": ["claims_administration", "restructuring_services"], "cases": ["TPI Composites"]}
+    ]
+  },
+  "market_conditions": {
+    "bankruptcy_filing_trends": {
+      "commercial_chapter_11_ytd": "+33% vs 2024",
+      "total_filings_12m": "+13.1% ending March 2025",
+      "mega_bankruptcies": "elevated levels continuing from 2024"
+    },
+    "credit_market_conditions": {
+      "borrowing_costs": "rising",
+      "credit_availability": "tightened", 
+      "refinancing_environment": "challenging",
+      "dip_financing": "readily_available_from_institutions"
+    },
+    "sector_specific_distress": [
+      {"sector": "entertainment", "trend": "regulatory_challenges", "examples": ["Avant Gardner"]},
+      {"sector": "renewable_energy", "trend": "capital_intensive_stress", "examples": ["TPI Composites"]},
+      {"sector": "real_estate", "percentage": "35% of 2024 filings"},
+      {"sector": "consumer_retail", "concern": "repeat_bankruptcy_risk"}
+    ]
+  }
+}

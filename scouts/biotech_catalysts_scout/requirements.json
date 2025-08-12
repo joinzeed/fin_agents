@@ -1,0 +1,146 @@
+{
+  "scout_name": "biotech_catalysts_scout",
+  "description": "Monitor US biotech companies under $500M market cap with high implied volatility and upcoming catalysts, focusing on clinical trial timelines and FDA approval probabilities",
+  "requirements": {
+    "objectives": [
+      "Identify US biotech stocks under $500M market cap with implied volatility over 50%",
+      "Track companies with upcoming catalysts in the next 1-6 months",
+      "Monitor new names entering the screening criteria",
+      "Analyze street expectations for clinical trial results",
+      "Assess FDA approval probability based on trial data requirements"
+    ],
+    "topics": [
+      {
+        "keyword": "biotech catalyst",
+        "context": "Clinical trial results, FDA approvals, data readouts",
+        "priority": "high"
+      },
+      {
+        "keyword": "Phase 2 trial results",
+        "context": "Mid-stage clinical trial outcomes and data",
+        "priority": "high"
+      },
+      {
+        "keyword": "Phase 3 trial results",
+        "context": "Late-stage clinical trial outcomes and pivotal data",
+        "priority": "high"
+      },
+      {
+        "keyword": "FDA approval",
+        "context": "Regulatory approvals and PDUFA dates",
+        "priority": "high"
+      },
+      {
+        "keyword": "PDUFA date",
+        "context": "FDA action dates for drug approvals",
+        "priority": "high"
+      },
+      {
+        "keyword": "data readout",
+        "context": "Clinical trial data releases and topline results",
+        "priority": "high"
+      },
+      {
+        "keyword": "orphan drug",
+        "context": "Rare disease treatments with expedited pathways",
+        "priority": "medium"
+      },
+      {
+        "keyword": "breakthrough therapy",
+        "context": "FDA breakthrough designation for significant unmet need",
+        "priority": "medium"
+      },
+      {
+        "keyword": "fast track designation",
+        "context": "FDA expedited review pathway",
+        "priority": "medium"
+      },
+      {
+        "keyword": "clinical hold",
+        "context": "FDA trial suspensions and regulatory issues",
+        "priority": "high"
+      }
+    ],
+    "information_types": [
+      "Clinical trial results and data readouts",
+      "FDA regulatory actions and approvals",
+      "PDUFA date announcements and outcomes",
+      "Trial enrollment updates and milestones",
+      "Regulatory pathway designations",
+      "Partnership and licensing deals",
+      "Analyst coverage initiations and updates",
+      "Management guidance on trial timelines",
+      "Competitive landscape changes",
+      "Regulatory policy changes affecting biotech"
+    ],
+    "schedule": {
+      "frequency": "daily",
+      "specific_times": ["09:00"],
+      "timezone": "EST",
+      "triggers": [
+        "New companies meeting market cap and IV criteria",
+        "Significant catalyst date updates",
+        "Major trial result announcements"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "High-impact catalysts with significant market moving potential",
+      "ranking_factors": [
+        "Proximity to catalyst date (1-6 months priority window)",
+        "Market cap under $500M threshold",
+        "Implied volatility above 50%",
+        "Clinical stage and indication significance",
+        "Street expectations vs potential outcomes",
+        "FDA approval probability based on trial design"
+      ],
+      "source_preferences": [
+        "Company press releases and SEC filings",
+        "ClinicalTrials.gov database updates",
+        "FDA regulatory communications",
+        "Biotech-focused news outlets (BioPharma Dive, Fierce Biotech)",
+        "Financial news with biotech coverage (Reuters, Bloomberg)",
+        "Analyst research reports and conference calls",
+        "Medical conference presentations and abstracts"
+      ]
+    },
+    "constraints": {
+      "time_limit": 45,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "24 hours",
+      "screening_criteria": {
+        "market_cap_max": "$500M",
+        "implied_volatility_min": "50%",
+        "geographic_focus": "US-listed companies",
+        "catalyst_timeframe": "1-6 months"
+      }
+    },
+    "output_preferences": {
+      "format": "structured_analysis",
+      "structure": "company_profiles_with_metrics",
+      "length": "3000-4000 words total",
+      "components": [
+        "Executive summary of new qualifiers and key updates",
+        "Qualifying companies list with key metrics table",
+        "Individual company catalyst timelines and analysis",
+        "Street expectations vs trial endpoints comparison",
+        "FDA approval probability assessment with key data points",
+        "Risk factors and potential binary outcomes"
+      ],
+      "style": "Analytical and data-driven, focusing on investment implications",
+      "focus_areas": [
+        "Catalyst timeline accuracy and updates",
+        "Trial design strength and FDA approval odds",
+        "Market expectations vs realistic outcomes",
+        "Key data points required for regulatory success",
+        "Competitive positioning and differentiation",
+        "Financial runway and funding needs"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

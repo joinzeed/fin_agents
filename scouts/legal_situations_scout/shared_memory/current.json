@@ -1,0 +1,171 @@
+{
+  "active_cases": {
+    "google_antitrust_search": {
+      "case_name": "United States v. Google LLC (Search)",
+      "court": "U.S. District Court, D.C.",
+      "judge": "Amit Mehta",
+      "status": "Awaiting remedies ruling",
+      "expected_ruling_date": "2025-08",
+      "financial_exposure": "$175B annual search revenue at risk",
+      "settlement_probability": 0.15,
+      "key_developments": ["Remedies trial concluded May 30, 2025", "Chrome divestiture proposed by DOJ"],
+      "priority_level": "highest"
+    },
+    "google_antitrust_adtech": {
+      "case_name": "United States v. Google LLC (Ad Tech)",
+      "court": "U.S. District Court, E.D. Va.",
+      "judge": "Leonie Brinkema",
+      "status": "Liability established, remedies pending",
+      "next_trial_date": "2025-09-22",
+      "financial_exposure": "$31B annual display ad revenue",
+      "settlement_probability": 0.10,
+      "key_developments": ["April 17, 2025: Found liable on 2 of 3 counts"],
+      "priority_level": "highest"
+    },
+    "maui_wildfire_settlement": {
+      "case_name": "Maui Wildfire Litigation",
+      "defendants": ["Hawaiian Electric", "Kamehameha Schools", "State of Hawaii"],
+      "settlement_amount": "$4.04B",
+      "status": "Settlement approved",
+      "payment_timeline": "Q4 2025",
+      "settlement_probability": 0.95,
+      "key_developments": ["Hawaii Supreme Court approval February 2025"],
+      "priority_level": "high"
+    },
+    "jj_talc_litigation": {
+      "case_name": "Johnson & Johnson Talc MDL",
+      "defendant": "Johnson & Johnson",
+      "outstanding_claims": 58643,
+      "status": "Bankruptcy settlement rejected, returning to tort system",
+      "rejected_settlement": "$8.2B",
+      "settlement_probability": 0.25,
+      "key_developments": ["March 31, 2025: Bankruptcy court rejection"],
+      "priority_level": "medium"
+    }
+  },
+  "monitored_companies": {
+    "GOOGL": {
+      "company_name": "Alphabet Inc.",
+      "market_cap": "$2.1T",
+      "active_cases": ["google_antitrust_search", "google_antitrust_adtech"],
+      "risk_level": "critical",
+      "total_exposure": "Potentially unlimited - structural breakup risk"
+    },
+    "JNJ": {
+      "company_name": "Johnson & Johnson",
+      "market_cap": "$450B",
+      "active_cases": ["jj_talc_litigation"],
+      "risk_level": "high",
+      "total_exposure": "$15-20B estimated"
+    },
+    "SOC": {
+      "company_name": "Sable Offshore Corp",
+      "active_cases": ["securities_fraud_class_action"],
+      "risk_level": "medium",
+      "class_period": "2025-05-19 to 2025-06-03"
+    },
+    "TMDX": {
+      "company_name": "TransMedics Group Inc",
+      "active_cases": ["securities_fraud_allegations"],
+      "risk_level": "medium",
+      "status": "Active litigation 2025"
+    }
+  },
+  "recent_developments": [
+    {
+      "date": "2025-08-12",
+      "event": "Research run completed - comprehensive legal landscape analysis",
+      "impact": "Updated tracking for 15+ major legal situations"
+    },
+    {
+      "date": "2025-05-30",
+      "event": "Google search antitrust remedies trial concludes",
+      "impact": "Awaiting August ruling on potential Chrome divestiture"
+    },
+    {
+      "date": "2025-04-17",
+      "event": "Google found liable in ad tech antitrust case",
+      "impact": "$31B annual revenue at risk, remedies trial Sept 2025"
+    },
+    {
+      "date": "2025-03-31",
+      "event": "J&J $8.2B talc bankruptcy settlement rejected",
+      "impact": "58,643 cases return to individual tort litigation"
+    },
+    {
+      "date": "2025-02-10",
+      "event": "Hawaii Supreme Court approves $4B wildfire settlement",
+      "impact": "Largest wildfire settlement in US history approved"
+    }
+  ],
+  "settlement_tracker": {
+    "q3_2025_expected": [
+      {
+        "case": "Google antitrust search remedies",
+        "expected_date": "August 2025",
+        "type": "Court ruling",
+        "estimated_impact": "Industry restructuring"
+      }
+    ],
+    "major_settlements_2025": [
+      {
+        "case": "Maui wildfire",
+        "amount": "$4.04B",
+        "status": "Approved"
+      },
+      {
+        "case": "NCAA athlete compensation",
+        "amount": "$2.75B",
+        "status": "Approved"
+      },
+      {
+        "case": "Poultry wage-fixing",
+        "amount": "$398M",
+        "status": "Approved"
+      }
+    ]
+  },
+  "regulatory_actions": {
+    "sec_enforcement_q1_2025": {
+      "activity_level": "Record high",
+      "focus_areas": ["AI-washing", "cryptocurrency violations", "market manipulation"],
+      "financial_remedies_fy2024": "$8.2B",
+      "key_initiative": "Crypto Task Force established January 21, 2025"
+    },
+    "doj_antitrust": {
+      "active_cases": ["Google (2 cases)", "Apple", "Amazon (scheduled June 2025)"],
+      "enforcement_trend": "Structural remedies preferred over behavioral"
+    },
+    "ftc_priorities_2025": {
+      "focus_areas": ["Privacy enforcement", "Serial acquisitions", "Healthcare data protection"],
+      "notable_actions": ["General Motors data sharing case"]
+    }
+  },
+  "last_updated": "2025-08-12T14:46:34Z",
+  "next_review_dates": {
+    "google_search_ruling": "2025-08-31",
+    "google_adtech_trial": "2025-09-22",
+    "meta_antitrust_trial": "2025-04-14",
+    "amazon_ftc_trial": "2025-06-01"
+  },
+  "priority_alerts": [
+    {
+      "alert_id": "GOOGL_CRITICAL",
+      "message": "Google faces dual antitrust rulings in Q3/Q4 2025 with potential structural breakup",
+      "priority": "critical",
+      "monitoring_triggers": ["Court ruling announcements", "Stock price movements >10%", "DOJ public statements"]
+    },
+    {
+      "alert_id": "MASS_TORT_TREND",
+      "message": "2025 settlements averaging 300% higher than 2020-2022, indicating new liability standards",
+      "priority": "high",
+      "monitoring_triggers": ["New billion-dollar settlements", "Class certification decisions"]
+    },
+    {
+      "alert_id": "SEC_AI_ENFORCEMENT",
+      "message": "SEC prioritizing AI-washing enforcement with 12 cases in H1 2025",
+      "priority": "medium",
+      "monitoring_triggers": ["New AI-related enforcement actions", "Crypto Task Force recommendations"]
+    }
+  ]
+}

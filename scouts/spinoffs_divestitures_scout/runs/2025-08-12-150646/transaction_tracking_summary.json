@@ -1,0 +1,129 @@
+{
+  "analysis_date": "2025-08-12T15:06:46Z",
+  "run_id": "2025-08-12-150646",
+  "active_transactions": {
+    "dupont_electronics": {
+      "parent_company": "DuPont de Nemours, Inc.",
+      "parent_ticker": "DD",
+      "spinco_name": "Qnity Electronics, Inc.",
+      "spinco_ticker": "TBD",
+      "transaction_type": "spin-off",
+      "status": "pending",
+      "announcement_date": "2025-02-28",
+      "target_completion": "2025-11-01",
+      "form_10_status": "filed",
+      "distribution_ratio": "TBD",
+      "tax_treatment": "tax-free_section_355",
+      "shareholder_vote_required": false,
+      "business_description": "Semiconductor and electronics materials",
+      "2024_revenue": "$5.93B",
+      "2024_ebitda": "$1.717B",
+      "2024_margin": "29.0%",
+      "key_milestones": {
+        "form_10_filed": "2025-02-28",
+        "sec_effectiveness": "pending",
+        "board_approval": "pending", 
+        "tax_opinion": "pending",
+        "financing_completion": "pending",
+        "distribution_date": "2025-11-01"
+      },
+      "investment_thesis": [
+        "Pure-play semiconductor materials exposure",
+        "Strong margin expansion trajectory", 
+        "AI and 5G growth tailwinds",
+        "Management focus improvement"
+      ],
+      "risk_factors": [
+        "Technology cycle sensitivity",
+        "Competitive landscape pressure",
+        "Regulatory approval timing",
+        "Standalone execution risk"
+      ]
+    }
+  },
+  "completed_transactions": {
+    "holcim_amrize": {
+      "parent_company": "Holcim Ltd",
+      "parent_ticker": "HOLN.SW",
+      "spinco_name": "Amrize Inc.",
+      "spinco_ticker": "AMRZ (NYSE/SIX)",
+      "transaction_type": "spin-off",
+      "status": "completed",
+      "announcement_date": "2024-Q4", 
+      "completion_date": "2025-06-23",
+      "distribution_ratio": "1:1",
+      "tax_treatment": "tax-free_swiss_us",
+      "shareholder_approval": "99.75%",
+      "business_description": "North American building solutions",
+      "record_date": "2025-06-20",
+      "distribution_date": "2025-06-23",
+      "trading_commenced": "2025-06-23",
+      "index_inclusion": ["SMI", "SLI"],
+      "key_metrics": {
+        "shareholder_approval_rate": "99.75%",
+        "trading_venues": ["NYSE", "SIX"],
+        "distribution_method": "dividend_in_kind"
+      },
+      "success_factors": [
+        "Clear geographic focus",
+        "Strong shareholder support",
+        "Immediate index inclusion", 
+        "Successful dual listing"
+      ],
+      "lessons_learned": [
+        "1:1 ratio provides simplicity",
+        "Tax optimization crucial",
+        "Dual listing successful",
+        "High approval threshold achieved"
+      ]
+    }
+  },
+  "market_environment": {
+    "divestiture_activity_level": "moderate_to_high",
+    "dealmaker_consideration_rate": "48%",
+    "historical_outperformance": "2x_average_returns",
+    "value_creation_premium": "20%_post_spinoff",
+    "regulatory_environment": "supportive",
+    "sec_developments": {
+      "edgar_next_launch": "2025-03-24",
+      "new_proxy_requirements": "2025",
+      "sec_leadership": "paul_atkins_nominated"
+    }
+  },
+  "monitoring_priorities": {
+    "immediate": [
+      "DuPont Form 10 effectiveness",
+      "DuPont distribution ratio disclosure", 
+      "Amrize trading performance tracking",
+      "Q3 earnings season spin-off announcements"
+    ],
+    "medium_term": [
+      "DuPont spin-off execution",
+      "New transaction announcements",
+      "Regulatory policy changes",
+      "Technology sector spin-off trends"
+    ],
+    "ongoing": [
+      "SEC EDGAR filing monitoring",
+      "Analyst coverage developments",
+      "Market performance benchmarking",
+      "Tax treatment precedents"
+    ]
+  },
+  "key_sources": [
+    "SEC EDGAR database",
+    "Company investor relations",
+    "Financial news wires",
+    "Analyst research reports",
+    "Regulatory filings",
+    "Corporate presentations"
+  ],
+  "next_update_triggers": [
+    "DuPont Form 10 effectiveness",
+    "New spin-off announcements >$100M",
+    "Significant timeline changes",
+    "Regulatory filing updates",
+    "Material analyst commentary",
+    "Post-distribution trading performance"
+  ]
+}

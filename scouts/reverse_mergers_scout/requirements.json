@@ -1,0 +1,165 @@
+{
+  "scout_name": "reverse_mergers_scout",
+  "description": "Monitor and analyze reverse merger announcements, tracking deal progress, regulatory filings, and stock impact assessment from announcement through completion",
+  "requirements": {
+    "objectives": [
+      "Track announced reverse mergers and provide immediate notifications",
+      "Monitor merger progress through key milestones and regulatory checkpoints",
+      "Analyze completion requirements and identify potential roadblocks",
+      "Assess positive/negative stock impact implications for all parties",
+      "Identify and evaluate risks associated with each merger transaction",
+      "Provide timeline analysis of required steps for deal completion"
+    ],
+    "topics": [
+      {
+        "keyword": "reverse merger announcement",
+        "context": "New reverse merger deals, acquisition announcements, business combinations",
+        "priority": "high"
+      },
+      {
+        "keyword": "reverse takeover",
+        "context": "Alternative terminology for reverse merger transactions",
+        "priority": "high"
+      },
+      {
+        "keyword": "shell company merger",
+        "context": "Public shell companies acquiring private operating businesses",
+        "priority": "high"
+      },
+      {
+        "keyword": "shareholder approval meeting",
+        "context": "Scheduled votes on merger proposals and related matters",
+        "priority": "high"
+      },
+      {
+        "keyword": "proxy statement filing",
+        "context": "DEF 14A filings and proxy materials for merger votes",
+        "priority": "high"
+      },
+      {
+        "keyword": "8-K merger filing",
+        "context": "Current report filings related to merger announcements and updates",
+        "priority": "high"
+      },
+      {
+        "keyword": "merger agreement amendment",
+        "context": "Changes to deal terms, pricing, or conditions",
+        "priority": "high"
+      },
+      {
+        "keyword": "regulatory approval merger",
+        "context": "SEC, state, or other regulatory approvals required for completion",
+        "priority": "medium"
+      },
+      {
+        "keyword": "merger completion",
+        "context": "Closed transactions and final merger effectiveness",
+        "priority": "high"
+      },
+      {
+        "keyword": "merger termination",
+        "context": "Cancelled or terminated reverse merger deals",
+        "priority": "high"
+      },
+      {
+        "keyword": "due diligence disclosure",
+        "context": "Material adverse changes or discoveries affecting merger",
+        "priority": "medium"
+      },
+      {
+        "keyword": "financing condition merger",
+        "context": "Funding requirements and PIPE transactions for mergers",
+        "priority": "medium"
+      }
+    ],
+    "information_types": [
+      "Merger announcement press releases and filings",
+      "Deal terms including exchange ratios and valuations",
+      "Regulatory filing updates (8-K, proxy statements, amendments)",
+      "Shareholder meeting schedules and voting results",
+      "Due diligence findings and material adverse changes",
+      "Financing arrangements and PIPE transaction details",
+      "Management presentations and investor calls",
+      "Legal and regulatory approval status updates",
+      "Timeline changes and milestone updates",
+      "Analyst coverage and market reaction analysis"
+    ],
+    "schedule": {
+      "frequency": "event-driven",
+      "specific_times": [],
+      "timezone": "EST",
+      "triggers": [
+        "New reverse merger announcements",
+        "Proxy statement filings and amendments",
+        "Shareholder meeting announcements and results",
+        "Regulatory filing updates (8-K, 10-K, 10-Q)",
+        "Deal term modifications or amendments",
+        "Completion or termination announcements",
+        "Material adverse change disclosures"
+      ]
+    },
+    "priorities": {
+      "focus_criteria": "Event-driven monitoring with immediate alerts for new announcements and key milestone updates",
+      "ranking_factors": [
+        "Deal announcement recency and materiality",
+        "Market capitalization and transaction value",
+        "Proximity to key milestone dates",
+        "Regulatory complexity and approval requirements",
+        "Shareholder approval likelihood and timing",
+        "Management track record and execution capability"
+      ],
+      "source_preferences": [
+        "Company press releases and SEC filings (8-K, DEF 14A)",
+        "SEC EDGAR database for real-time filing updates",
+        "Financial news outlets (Reuters, Bloomberg, MarketWatch)",
+        "Business wire and PR newswire announcements",
+        "Analyst research reports and conference call transcripts",
+        "Legal and regulatory announcement databases",
+        "Stock exchange notices and trading halt announcements"
+      ]
+    },
+    "constraints": {
+      "time_limit": 30,
+      "source_restrictions": [],
+      "depth": "deep",
+      "recency_window": "real-time to 7 days for initial analysis",
+      "monitoring_scope": {
+        "geographic_focus": "US-listed public companies",
+        "market_cap_range": "All sizes",
+        "exchange_coverage": "NYSE, NASDAQ, OTC markets",
+        "industry_focus": "All sectors"
+      }
+    },
+    "output_preferences": {
+      "format": "structured_analysis",
+      "structure": "deal_specific_analysis_with_timeline",
+      "length": "2000-3000 words per significant deal update",
+      "components": [
+        "Deal overview and key terms summary",
+        "Timeline of required steps for completion",
+        "Current regulatory filing status and updates",
+        "Stock impact analysis with bull/bear scenarios",
+        "Comprehensive risk assessment and mitigation factors",
+        "Key dates and milestone tracking calendar",
+        "Management commentary and strategic rationale",
+        "Market reaction and analyst sentiment analysis"
+      ],
+      "style": "Analytical and comprehensive, focusing on actionable investment insights and risk assessment",
+      "focus_areas": [
+        "Deal completion probability and timeline accuracy",
+        "Regulatory approval requirements and status",
+        "Shareholder approval likelihood and voting dynamics",
+        "Financing conditions and funding adequacy",
+        "Material adverse change risks and disclosure quality",
+        "Stock price impact scenarios and trading implications",
+        "Management execution track record and credibility",
+        "Competitive and strategic rationale assessment"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2025-08-12T00:00:00Z",
+    "last_modified": "2025-08-12T00:00:00Z",
+    "version": "1.0"
+  }
+}

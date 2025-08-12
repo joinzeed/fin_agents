@@ -1,0 +1,112 @@
+{
+  "last_updated": "2025-08-12T15:40:00Z",
+  "active_deals": {
+    "kalmar_oyj_demerger": {
+      "company": "Kalmar Oyj",
+      "exchange": "Nasdaq Helsinki",
+      "type": "demerger_listing",
+      "market_cap": "EUR 1.4 billion",
+      "date": "2024-07",
+      "status": "completed",
+      "strategic_rationale": "business_separation_from_cargotec"
+    },
+    "nib_green_bond": {
+      "issuer": "Nordic Investment Bank",
+      "type": "green_bond",
+      "framework": "Environmental Bond Framework",
+      "date": "2024-08",
+      "status": "issued"
+    }
+  },
+  "tracked_companies": {
+    "kalmar_oyj": {
+      "exchange": "Nasdaq Helsinki",
+      "sector": "industrial_equipment",
+      "market_cap": "EUR 1.4 billion",
+      "last_activity": "2024-07-demerger",
+      "tracking_reason": "major_nordic_listing"
+    },
+    "dsb": {
+      "exchange": "Nordic Markets",
+      "sector": "transportation",
+      "last_activity": "2024-Q3-green_bond",
+      "tracking_reason": "inaugural_green_bond"
+    },
+    "kesko": {
+      "exchange": "Nordic Markets", 
+      "sector": "retail",
+      "last_activity": "2024-Q3-green_bond",
+      "tracking_reason": "inaugural_green_bond"
+    }
+  },
+  "market_conditions": {
+    "nordic_bonds": {
+      "trend": "strong_growth",
+      "volume": "EUR 120 billion outstanding",
+      "growth": "+60% new issuance in 2024",
+      "key_sectors": ["real_estate", "utilities"]
+    },
+    "euronext": {
+      "equity_listings": "53 new companies in 2024",
+      "capital_raised": "EUR 3.9 billion (+55% YoY)",
+      "debt_records": "14,700+ new bonds (record)",
+      "international_appeal": "50% of European international listings"
+    },
+    "lse": {
+      "ipo_activity": "subdued - only 2 Q3 listings",
+      "q3_proceeds": "GBP 64.8 million",
+      "follow_on_strength": "USD 28 billion (+53% YoY)",
+      "full_year_outlook": "18 listings total (lowest since 2010)"
+    }
+  },
+  "underwriter_league_tables": {
+    "european_leaders": [
+      {"bank": "JPMorgan", "position": "leading_global_ma", "strength": "levfin_revenue"},
+      {"bank": "Goldman_Sachs", "position": "tops_european_table", "ecm_rank": "strong"},
+      {"bank": "BNP_Paribas", "position": "european_leader", "strength": "local_presence"},
+      {"bank": "Barclays", "position": "6th_in_ecm", "note": "highest_in_decade"}
+    ],
+    "nordic_players": [
+      {"bank": "Danske_Bank", "strength": "debt_capital_markets"},
+      {"bank": "Nordea", "strength": "corporate_relationships"},
+      {"bank": "SEB", "strength": "equity_and_debt"},
+      {"bank": "Carnegie", "strength": "boutique_advisory"}
+    ]
+  },
+  "recent_transactions": [
+    {
+      "date": "2024-07",
+      "company": "Kalmar Oyj",
+      "exchange": "Nasdaq Helsinki",
+      "type": "demerger_listing",
+      "amount": "EUR 1.4 billion market cap",
+      "structure": "Class B shares",
+      "parent": "Cargotec Oyj",
+      "sector": "industrial_equipment"
+    },
+    {
+      "date": "2024-08",
+      "issuer": "Nordic Investment Bank",
+      "type": "green_bond",
+      "framework": "Environmental Bond Framework",
+      "focus": "environmental_projects",
+      "market": "nordic_sustainable_finance"
+    },
+    {
+      "date": "2024-Q3",
+      "issuer": "DSB",
+      "type": "inaugural_green_bond",
+      "issuer_type": "danish_state_railway",
+      "purpose": "railway_infrastructure",
+      "significance": "first_green_bond"
+    },
+    {
+      "date": "2024-Q3", 
+      "issuer": "Kesko",
+      "type": "inaugural_green_bond",
+      "issuer_type": "finnish_trading_company",
+      "purpose": "sustainability_initiatives",
+      "significance": "first_green_bond"
+    }
+  ]
+}
